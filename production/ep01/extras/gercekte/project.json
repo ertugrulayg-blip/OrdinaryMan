@@ -1,0 +1,297 @@
+{
+ "version": 1,
+ "project": {
+  "title": "Gerçekte ne oldu? / What really happened?",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "background": "#fbf5e8"
+ },
+ "scenes": [
+  {
+   "id": "title",
+   "duration": 3.5,
+   "objects": [
+    {
+     "id": "q",
+     "kind": "text",
+     "text": "Gerçekte ne oldu?",
+     "x": 560,
+     "y": 400,
+     "height": 110,
+     "animations": [
+      {
+       "type": "write",
+       "start": 0.2,
+       "duration": 1.6
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "kind": "text",
+     "text": "What really happened?",
+     "x": 700,
+     "y": 560,
+     "height": 56,
+     "animations": [
+      {
+       "type": "fade",
+       "start": 1.4,
+       "duration": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siege",
+   "duration": 5,
+   "transition": {
+    "type": "fade",
+    "duration": 0.5
+   },
+   "objects": [
+    {
+     "id": "wall",
+     "kind": "svg",
+     "asset": "wall.svg",
+     "x": 140,
+     "y": 260,
+     "width": 820,
+     "height": 465,
+     "animations": [
+      {
+       "type": "draw",
+       "start": 0,
+       "duration": 2.2
+      }
+     ]
+    },
+    {
+     "id": "ladder",
+     "kind": "svg",
+     "asset": "ladder.svg",
+     "x": 930,
+     "y": 420,
+     "width": 190,
+     "height": 310,
+     "animations": [
+      {
+       "type": "draw",
+       "start": 1.6,
+       "duration": 1.2
+      },
+      {
+       "type": "rotate",
+       "start": 3.2,
+       "duration": 0.6,
+       "to": 18
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "kind": "text",
+     "text": "10 yıl kuşatma.",
+     "x": 1200,
+     "y": 330,
+     "height": 60,
+     "animations": [
+      {
+       "type": "write",
+       "start": 0.6,
+       "duration": 1.6
+      }
+     ]
+    },
+    {
+     "id": "t1e",
+     "kind": "text",
+     "text": "Surlar hiç aşılamadı.",
+     "x": 1200,
+     "y": 410,
+     "height": 50,
+     "animations": [
+      {
+       "type": "write",
+       "start": 1.4,
+       "duration": 1.2
+      }
+     ]
+    },
+    {
+     "id": "t1e2",
+     "kind": "text",
+     "text": "10 years of siege. The walls never fell.",
+     "x": 1200,
+     "y": 500,
+     "height": 32,
+     "animations": [
+      {
+       "type": "fade",
+       "start": 2.4,
+       "duration": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "horse",
+   "duration": 5,
+   "transition": {
+    "type": "fade",
+    "duration": 0.5
+   },
+   "objects": [
+    {
+     "id": "card",
+     "kind": "shape",
+     "shape": "card",
+     "x": 180,
+     "y": 200,
+     "width": 760,
+     "height": 680,
+     "fill": "#ffffff",
+     "stroke": "#e8dcc4",
+     "radius": 32,
+     "animations": [
+      {
+       "type": "fade",
+       "start": 0,
+       "duration": 0.4
+      }
+     ]
+    },
+    {
+     "id": "h",
+     "kind": "svg",
+     "asset": "horse.svg",
+     "x": 240,
+     "y": 280,
+     "width": 640,
+     "height": 566,
+     "animations": [
+      {
+       "type": "draw",
+       "start": 0.3,
+       "duration": 2.6
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "kind": "text",
+     "text": "Sonunda: bir tahta at.",
+     "x": 1060,
+     "y": 420,
+     "height": 64,
+     "animations": [
+      {
+       "type": "write",
+       "start": 1.0,
+       "duration": 1.4
+      }
+     ]
+    },
+    {
+     "id": "t2e",
+     "kind": "text",
+     "text": "In the end: a wooden horse.",
+     "x": 1060,
+     "y": 510,
+     "height": 36,
+     "animations": [
+      {
+       "type": "fade",
+       "start": 2.0,
+       "duration": 0.6
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "kind": "text",
+     "text": "Merdiven değil, hile.",
+     "x": 1060,
+     "y": 640,
+     "height": 50,
+     "animations": [
+      {
+       "type": "write",
+       "start": 3.0,
+       "duration": 1.2
+      },
+      {
+       "type": "highlight",
+       "start": 4.2,
+       "duration": 0.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "duration": 4,
+   "transition": {
+    "type": "fade",
+    "duration": 0.5
+   },
+   "objects": [
+    {
+     "id": "tea",
+     "kind": "svg",
+     "asset": "tea.svg",
+     "x": 300,
+     "y": 320,
+     "width": 300,
+     "height": 390,
+     "animations": [
+      {
+       "type": "draw",
+       "start": 0,
+       "duration": 1.4
+      }
+     ]
+    },
+    {
+     "id": "s",
+     "kind": "text",
+     "text": "TARİH 1 · UFUK 0",
+     "x": 720,
+     "y": 440,
+     "height": 96,
+     "animations": [
+      {
+       "type": "write",
+       "start": 0.6,
+       "duration": 1.4
+      },
+      {
+       "type": "highlight",
+       "start": 2.4,
+       "duration": 0.8
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "kind": "text",
+     "text": "Gelecek bölüm: Ufuk, Napolyon'a Rusya'yı anlatıyor.",
+     "x": 720,
+     "y": 600,
+     "height": 36,
+     "animations": [
+      {
+       "type": "fade",
+       "start": 2.2,
+       "duration": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -11,6 +11,8 @@ export async function renderProject(project: HandDrawProject, outputLocation: st
   const prepared = structuredClone(project) as PreparedProject;
   for (const scene of prepared.scenes) for (const object of scene.objects) if (object.kind === "svg" && object.asset) object.assetContent = await readFile(join(assetDirectory, object.asset), "utf8");
   const entryPoint = join(dirname(fileURLToPath(import.meta.url)), "index.js"); const serveUrl = await bundle({ entryPoint });
-  const composition = await selectComposition({ serveUrl, id: "HandDrawAnimation", inputProps: { project: prepared } });
-  await renderMedia({ composition, serveUrl, codec: "h264", outputLocation, inputProps: { project: prepared } });
+  // Offline environments: point Remotion at a local Chrome instead of letting it download one.
+  const browserExecutable = process.env.HANDDRAW_BROWSER || null;
+  const composition = await selectComposition({ serveUrl, id: "HandDrawAnimation", inputProps: { project: prepared }, browserExecutable });
+  await renderMedia({ composition, serveUrl, codec: "h264", outputLocation, inputProps: { project: prepared }, browserExecutable, concurrency: 1 });
 }
