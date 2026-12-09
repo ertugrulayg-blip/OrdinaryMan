@@ -29,7 +29,7 @@ Excuse me. Where are you from?
 ...Kadıköy.
 
 8
-00:00:49,200 --> 00:00:51,000
+00:00:49,000 --> 00:00:51,500
 ...Okay. Two weeks.
 
 9

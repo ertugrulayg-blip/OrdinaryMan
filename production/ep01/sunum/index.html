@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ben Olsam Bölüm 1</title>
+<meta name="claude:search" content="Bir animasyon komedi dizisinin ilk bölüm demosu için sabah sunumu: 56 saniyelik film, yönetmen kararları, karakter kitleri, seslendirme seçimi, ek görseller ve sonraki adımlar. Antik Yunan siyah figür vazo renklerinde, kil turuncusu ve siyah bir film dosyası gibi görünür. Animatic, pitch deck, yapım dosyası.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a morning screening for the series' creator, confident and warm
+   IDEA the episode's own Attic vase: clay ground, black figures, a meander border, a production dossier
+   PICTURE the finished film itself, large at the top, framed like a vase panel
+   COLOUR clay #d9824a, vase black #231a15, slip white #efe2c6, tea red #b0451f as accent
+   TYPE Permanent Marker (the film's own end-card lettering) + Rubik
+   LAYOUT title over the film full width; then numbered-by-heading sections in two columns, stacking under 760px */
+:root{color-scheme:light dark;--bg:light-dark(#efe2c6,#17110d);--ink:light-dark(#231a15,#efe2c6);--clay:#d9824a;--clayDk:#b9652f;--black:#231a15;--red:#b0451f;--card:light-dark(#f7eedb,#221913);--rule:light-dark(#d8c6a2,#3a2b21);--mute:light-dark(#5b4a3d,#c8b597)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 Rubik,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--clay);color:var(--black)}
+.meander{height:22px;background:var(--black) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='22' viewBox='0 0 44 22'%3E%3Cpath d='M2 20V2h18v14H8V8h6' fill='none' stroke='%23d9824a' stroke-width='3'/%3E%3Cpath d='M24 20V2h18v14H30V8h6' fill='none' stroke='%23d9824a' stroke-width='3'/%3E%3C/svg%3E") repeat-x center/44px 22px}
+h1{font:400 clamp(40px,6vw,76px)/1.02 'Permanent Marker',cursive;margin:0;letter-spacing:-.01em}
+h1 small{display:block;font:500 clamp(18px,2.2vw,24px)/1.3 Rubik,sans-serif;margin-top:10px}
+.lede{font-size:clamp(17px,1.6vw,19px);max-width:62ch;margin:18px 0 26px}
+.film{background:var(--black);padding:clamp(8px,1.2vw,14px);border-radius:6px;box-shadow:0 18px 0 -6px var(--clayDk)}
+.film video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:2px}
+.cap{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;margin-top:22px;color:#3a2618}
+.cap b{font-weight:700}
+h2{font:400 clamp(28px,3.4vw,40px)/1.08 'Permanent Marker',cursive;margin:0 0 18px;color:var(--ink)}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 12px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.dec article{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:18px 20px}
+.dec article p{color:var(--mute);margin:0}
+.beats{list-style:none;padding:0;margin:0;border-left:3px solid var(--clay)}
+.beats li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:10px;padding:7px 0 7px 14px;border-bottom:1px solid var(--rule)}
+.beats time{font-weight:700;color:var(--red);white-space:nowrap;font-variant-numeric:tabular-nums}
+figure{margin:0}
+figure img,figure video{display:block;width:100%;border-radius:8px;border:1px solid var(--rule);background:#fff}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:500;color:var(--mute)}
+.scroll{overflow-x:auto}
+.warn{background:var(--black);color:#efe2c6;border-radius:10px;padding:20px 22px}
+.warn h3{color:var(--clay)}
+.warn code{background:#3a2b21;padding:1px 6px;border-radius:4px;overflow-wrap:anywhere}
+ol.next{padding-left:1.3em;margin:0}
+ol.next li{margin-bottom:8px}
+.dark{background:var(--black);color:#efe2c6}
+.dark h2{color:var(--clay)}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.beats li{grid-template-columns:4em minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="meander"></div>
+<header class="band hero">
+  <div class="wrap">
+    <h1>BEN OLSAM · Truva<small>If It Were Me, Bölüm 1 · 56 saniyelik demo · gece boyunca çekildi</small></h1>
+    <p class="lede">Ufuk kahvede belgesele “On yıl mı? Ben o şehri bir haftada alırdım” diyor, çayın girdabından Truva'ya düşüyor ve merdivenli planı on beş saniyede çöküyor. Tarih 1, Ufuk 0.</p>
+    <div class="film"><video id="film" controls playsinline preload="metadata" poster="poster.jpg" src="ep01_truva.mp4"></video></div>
+    <div class="cap"><span><b>Ses:</b> kodla sentezlenen müzik ve efekt + gömülü altyazı</span><span><b>Seslendirme:</b> üretildi, indirilemedi (aşağıda)</span><span><b>Teknik:</b> p5.js + p5.brush, 12 fps “on twos”</span></div>
+  </div>
+</header>
+<div class="meander"></div>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>Bölümün ritmi</h2>
+      <ol class="beats">
+        <li><time>0:01</time><span>TV belgeseli: “For ten long years…”</span></li>
+        <li><time>0:07</time><span>Ufuk: “Ten years? I'd take that city in a week.”</span></li>
+        <li><time>0:13</time><span>Rıza çayı doldurur: “Emin misin?” · “Absolutely.”</span></li>
+        <li><time>0:17</time><span>Çay bardağında girdap, renkler vazo kiline döner</span></li>
+        <li><time>0:21</time><span>Akha kampına düşüş, bardak hâlâ dolu, zafer pozu</span></li>
+        <li><time>0:26</time><span>“Ladders! Everybody, up the walls!”</span></li>
+        <li><time>0:30</time><span>Bitmeyen sur, oklar, kamera yukarı tırmanır</span></li>
+        <li><time>0:36</time><span>Kibar Truvalı nöbetçi: “Excuse me. Where are you from?”</span></li>
+        <li><time>0:40</time><span>Sessizlik. “…Kadıköy.” Merdiven duvardan ayrılır</span></li>
+        <li><time>0:44</time><span>Çöküş. Kuşlar. Bardak ayakta, bir yudum</span></li>
+        <li><time>0:49</time><span>“…Okay. Two weeks.” Hüzünlü trombon</span></li>
+        <li><time>0:52</time><span>Kart: TARİH 1 · UFUK 0, ve son kez “Emin misin?”</span></li>
+      </ol>
+    </div>
+    <div>
+      <h2>Kadro</h2>
+      <figure><img src="cast.jpg" alt="Ufuk elinde çay bardağıyla, garson Rıza çaydanlıkla ve ince belli çay bardağı"><figcaption>Ufuk (hardal ceket, tek perçem), Rıza (garson, önlük, çaydanlık) ve dizinin marka nesnesi: ince belli bardak.</figcaption></figure>
+      <div class="scroll" style="margin-top:18px"><table>
+        <thead><tr><th>Rol</th><th>Ses (ElevenLabs v4)</th><th>Neden</th></tr></thead>
+        <tbody>
+          <tr><td>Anlatıcı</td><td>Giles</td><td>Ağırbaşlı belgesel tonu; TV'den geldiği için bandı daraltılıyor</td></tr>
+          <tr><td>Ufuk</td><td>Serhat Topcu</td><td>Rahat, kendinden emin, Türk aksanlı İngilizce. Alternatif çekim: Alan Ace</td></tr>
+          <tr><td>Rıza</td><td>Recep Sağlık</td><td>Kuru, tek kelimelik ironi</td></tr>
+          <tr><td>Nöbetçi</td><td>Nick</td><td>Aşırı kibar İngiliz; şaka nezaketin kendisi</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Verdiğim kararlar</h2>
+    <div class="dec">
+      <article><h3>İki dünya, iki görsel dil</h3><p>Kahve sıcak ve tam renkli. Truva bir Attika siyah figür vazosu: kil zemin, siyah figürler, kazıma çizgiler, menderes bordür. Ufuk orada bile kendi renklerinde kalır; diyalogsuz okunan “yabancı” fikri, global izleyici için.</p></article>
+      <article><h3>Marka nesnesi: çay bardağı</h3><p>Portal onun yüzeyinden açılır, hiçbir felakette düşmez, kapanış kartının kahramanıdır. Her bölüm aynı bardakla başlar ve biter.</p></article>
+      <article><h3>“Emin misin?” her dilde Türkçe</h3><p>Rıza'nın tek repliği dizinin imzası olur; İngilizce versiyonda altyazıyla verilir, kapanışta tekrar duyulur.</p></article>
+      <article><h3>En büyük gülme bir sessizlikte</h3><p>Nöbetçinin kibar sorusundan sonra kamera yarım saniye geri çekilir, minicik Ufuk görünür: “…Kadıköy.” Şaka yer adında değil, bekleyişte.</p></article>
+      <article><h3>Tek melodi, iki çalgı</h3><p>Hicaz makamında tek tema: kahvede saz ve darbuka, Truva'da lir ve def. İki dünya müzikte kafiyeli; kapanışta ikisi birlikte çalar. Tamamı kodla sentezlendi.</p></article>
+      <article><h3>Her bölüm kendi dönem sanatı</h3><p>Truva vazo, Napolyon ampir yağlı boya, Titanik 1912 kartpostalı… Dizinin görsel vaadi: her bölüm farklı bir sanat tarihi dersi.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="wrap">
+    <h2>Diğer becerilerle ek çıktılar</h2>
+    <div class="gal">
+      <figure><img src="keyart.jpg" alt="Müzede siyah figürlü amfora ve frizlerinin açılmış hâli; altta ΟΥΦΟΥΚ yazılı tek koşucu"><figcaption style="color:#c8b597">Anahtar görsel (claude çizim becerisi, siyah figür kütüphanesi): vazonun alt frizinde çok gerideki tek koşucu “ΟΥΦΟΥΚ”, yanında “ΙΣΤΟΡΙΑ Α · ΟΥΦΟΥΚ Ο”.</figcaption></figure>
+      <figure><video controls playsinline preload="metadata" src="gercekte_ne_oldu.mp4" poster="gercekte.jpg"></video><figcaption style="color:#c8b597">“Gerçekte ne oldu?” kuyruğu (HandDraw becerisi, 17 sn): her bölüm güldürür, sonra 15 saniyede gerçeği öğretir. “Merdiven değil, hile.”</figcaption></figure>
+      <figure><img src="faces.jpg" alt="Ufuk'un on iki yüz ifadesi"><figcaption style="color:#c8b597">Ufuk ifade kiti: 12 duygu, 5 açı. Yeni bölümlerde aynı kuklayı yönetiyoruz.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div class="warn">
+      <h3>Takıldığım tek yer: seslendirme dosyaları</h3>
+      <p>Dokuz replik ElevenLabs'te üretildi ve ağız hareketleri gerçek kelime zamanlamalarına göre çizildi. Ama dosyaların indiği sunucu (<code>elevenlabsusercontent.com</code>) bu bulut ortamının ağ politikasında kapalı. Bu yüzden film şimdilik müzik, efekt ve gömülü altyazıyla.</p>
+      <p style="margin:0">Oturuma bu adres için bir izin isteği bıraktım. Onaylarsan dosyaları indirip <code>audio/make_audio.py</code> ile miksi yeniden kurarım: müzik konuşmanın altında otomatik kısılıyor, yaklaşık 10 dakikalık iş.</p>
+    </div>
+    <div>
+      <h2>Sonraki adımlar</h2>
+      <ol class="next">
+        <li>Ağ izni, seslendirme indirme ve final miks.</li>
+        <li>Türkçe dublaj: aynı sahne dosyası, yalnızca replikler değişir.</li>
+        <li>İkinci tur rötuş: yerde yatan Ufuk'un yüzü, toz bulutları, Yunan askerlerine kişilik.</li>
+        <li>Bölüm 2 adayı: Napolyon ve Rusya kışı, “Ben olsam kışın girmezdim”.</li>
+        <li>Format: 60–90 sn, önce Shorts/Reels/TikTok için dikey kurgu.</li>
+      </ol>
+      <p style="margin-top:16px;color:var(--mute)">Kaynaklar, notlar ve altyazılar (TR/EN) <code>production/ep01</code> altında, <code>claude/dazzling-rubin-erbekp</code> dalında. Ayrıntılı gerekçeler: <code>YONETMEN_NOTLARI.md</code>.</p>
+    </div>
+  </div>
+</section>
+<div class="meander"></div>
+</body>
+</html>

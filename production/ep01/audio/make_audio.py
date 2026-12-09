@@ -234,16 +234,16 @@ for i in range(5):
     n = int(.12 * SR); tt = np.arange(n) / SR
     place(sfx, np.sin(2 * np.pi * (3200 + 900 * np.sin(tt * 90)) * tt) * env(n, .01, .05) * .08, 45.9 + i * .23)
 place(sfx, lp(noise(.5), 2500) * (np.sin(np.linspace(0, 30, int(.5 * SR))) ** 2) * .2, 48.0)   # slurp
-for i, (m, d) in enumerate([(55, .45), (54, .45), (53, .45), (52, 1.1)]):
+for i, (m, d) in enumerate([(55, .22), (54, .22), (53, .22), (52, .55)]):   # sad trombone, right after "weeks"
     n = int(d * SR)
-    place(music, lp(tone(midi(m), d, 'saw', .02 if i < 3 else .06), 1200) * env(n, .03, .12) * .14, 51.1 + i * .45)
+    place(music, lp(tone(midi(m), d, 'saw', .02 if i < 3 else .06), 1200) * env(n, .03, .1) * .14, 51.45 + i * .22)
 
 # --- I: the end card: the theme comes home, on both instruments, with pops for the titles ---
 for t_ in (52.3, 52.8, 53.5, 53.7):
     place(sfx, np.sin(2 * np.pi * np.linspace(600, 1200, int(.08 * SR)) * np.arange(int(.08 * SR)) / SR) * env(int(.08 * SR), .002, .05) * .15, t_)
-play_theme(music, 52.0, 'saz', .3, tempo=1.25)
-play_theme(music, 52.0, 'lyre', .18, transpose=-12, tempo=1.25)
-groove(music, 52.0, 55.6, 'darbuka', .2)
+play_theme(music, 52.45, 'saz', .3, tempo=1.35)
+play_theme(music, 52.45, 'lyre', .18, transpose=-12, tempo=1.35)
+groove(music, 52.45, 55.8, 'darbuka', .2)
 place(sfx, sw[: int(1.2 * SR)] * .15, 54.3)
 
 # --- ambience beds so no second is ever dead silent ---
@@ -273,7 +273,7 @@ def write(path, x):
 
 
 # --- VO, if the files are present: placed where the animation lip-syncs them; music ducks under speech ---
-VO = {'n1': 1.0, 'u1': 6.9, 'r1': 13.0, 'u2': 14.4, 'u3': 26.3, 'g1': 36.5, 'u4': 40.1, 'u5': 49.2, 'r2': 54.3}
+VO = {'n1': 1.0, 'u1': 6.9, 'r1': 13.0, 'u2': 14.4, 'u3': 26.3, 'g1': 36.5, 'u4': 40.1, 'u5': 49.0, 'r2': 54.3}
 FILES = {'n1': 'n1_narrator.mp3', 'u1': 'u1_tenyears.mp3', 'r1': 'r1_emin.mp3', 'u2': 'u2_absolutely.mp3', 'u3': 'u3_ladders.mp3',
          'g1': 'g1_where.mp3', 'u4': 'u4_kadikoy.mp3', 'u5': 'u5_twoweeks.mp3', 'r2': 'r1_emin.mp3'}
 vo = buf()
@@ -299,5 +299,7 @@ sfx = normalize(sfx, .6)
 write(os.path.join(HERE, 'music.wav'), music)
 write(os.path.join(HERE, 'sfx.wav'), sfx)
 mix = music * duck + sfx + vo * .95
+fade = np.ones(N); fade[-int(1.2 * SR):] = np.linspace(1, 0, int(1.2 * SR)) ** 2
+mix *= fade
 write(os.path.join(HERE, 'mix.wav'), normalize(mix, .92))
 print('VO lines mixed:', found or 'none (files missing)')

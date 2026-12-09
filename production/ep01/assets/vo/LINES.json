@@ -1,12 +1,253 @@
 {
-  "_note": "ElevenLabs flow 7PDAnoHbtmLIaikmskNQ. Durations and word timings from the generation results. Files could not be downloaded here (host blocked by the environment network policy).",
-  "n1": {"who": "TV narrator (Giles)", "text": "For ten long years, the Greeks laid siege to the mighty city of Troy.", "dur": 5.2, "session": "ipWe0GQT6ymIrruLl6YY", "gen": "pRjljbeoNQrKNw2HPjxp", "words": [[0,0.24],[0.32,0.64],[0.72,1.04],[1.12,1.76],[1.8,1.84],[1.92,2.24],[2.32,2.56],[2.72,3.12],[3.16,3.2],[3.28,3.36],[3.52,3.92],[4,4.32],[4.36,4.4],[4.56,5.28]]},
-  "u1": {"who": "Ufuk (Serhat Topcu)", "text": "Ten years? I'd take that city in a week.", "dur": 3.76, "session": "ccaTwF8ddfMUSB0d9XTg", "gen": "pCcIq6apj69N17okYY1y", "words": [[0,0.45],[0.56,0.8],[0.88,1.44],[2,2.24],[2.36,2.48],[2.56,2.64],[2.72,2.96],[3,3.04],[3.12,3.2],[3.36,3.84]]},
-  "r1": {"who": "Riza (Recep Saglik)", "text": "Emin misin?", "dur": 1.2, "session": "BwZJPSUsSNfVlGjvL3GQ", "gen": "Vnr2XbZ74hBkdpZdxeM6", "words": [[0.16,0.4],[0.52,1.04]]},
-  "u2": {"who": "Ufuk", "text": "Absolutely.", "dur": 1.36, "session": "2zMUdStwGUlA1h9L3PsY", "gen": "ekIbiQo6IK0AcszDP2UB", "words": [[0.16,1.36]]},
-  "u3": {"who": "Ufuk", "text": "Ladders! Everybody, up the walls!", "dur": 2.96, "session": "YV1BlCWvJPtHsGhE3MlP", "gen": "3XP5b9vsuZurSjwhgBTN", "words": [[0.16,0.8],[0.96,1.68],[1.76,1.92],[1.96,2],[2.08,2.96]]},
-  "g1": {"who": "Trojan guard (Nick)", "text": "Excuse me. Where are you from?", "dur": 2.32, "session": "ogPI8BqypyhuYokuvKW0", "gen": "traSHm6FKduUwyBLPvP5", "words": [[0.16,0.56],[0.64,1.04],[1.28,1.44],[1.52,1.6],[1.68,1.76],[1.92,2.4]]},
-  "u4": {"who": "Ufuk", "text": "...Kadıköy.", "dur": 1.28, "session": "zjQoFTYRt41PpqWPCfCK", "gen": "3s7TmrBCVvuptCBLObrv", "words": [[0.16,1.04]]},
-  "u5": {"who": "Ufuk", "text": "...Okay. Two weeks.", "dur": 1.8, "session": "2lGkSSR3LjecZtuIfIkH", "gen": "fQazQn814QCwvhxwQNJx", "words": null},
-  "alt_u1": {"who": "Alt casting for Ufuk (Alan Ace)", "text": "Ten years? I'd take that city in a week.", "dur": 3.76, "session": "OMAl4qTZ0oDxGbfpup6A", "gen": "bhoWFW4d6SwI042Ytv4t"}
+ "_note": "ElevenLabs flow 7PDAnoHbtmLIaikmskNQ. Durations and word timings from the generation results. Files could not be downloaded here (host blocked by the environment network policy).",
+ "n1": {
+  "who": "TV narrator (Giles)",
+  "text": "For ten long years, the Greeks laid siege to the mighty city of Troy.",
+  "dur": 5.2,
+  "session": "ipWe0GQT6ymIrruLl6YY",
+  "gen": "pRjljbeoNQrKNw2HPjxp",
+  "words": [
+   [
+    0,
+    0.24
+   ],
+   [
+    0.32,
+    0.64
+   ],
+   [
+    0.72,
+    1.04
+   ],
+   [
+    1.12,
+    1.76
+   ],
+   [
+    1.8,
+    1.84
+   ],
+   [
+    1.92,
+    2.24
+   ],
+   [
+    2.32,
+    2.56
+   ],
+   [
+    2.72,
+    3.12
+   ],
+   [
+    3.16,
+    3.2
+   ],
+   [
+    3.28,
+    3.36
+   ],
+   [
+    3.52,
+    3.92
+   ],
+   [
+    4,
+    4.32
+   ],
+   [
+    4.36,
+    4.4
+   ],
+   [
+    4.56,
+    5.28
+   ]
+  ]
+ },
+ "u1": {
+  "who": "Ufuk (Serhat Topcu)",
+  "text": "Ten years? I'd take that city in a week.",
+  "dur": 3.76,
+  "session": "ccaTwF8ddfMUSB0d9XTg",
+  "gen": "pCcIq6apj69N17okYY1y",
+  "words": [
+   [
+    0,
+    0.45
+   ],
+   [
+    0.56,
+    0.8
+   ],
+   [
+    0.88,
+    1.44
+   ],
+   [
+    2,
+    2.24
+   ],
+   [
+    2.36,
+    2.48
+   ],
+   [
+    2.56,
+    2.64
+   ],
+   [
+    2.72,
+    2.96
+   ],
+   [
+    3,
+    3.04
+   ],
+   [
+    3.12,
+    3.2
+   ],
+   [
+    3.36,
+    3.84
+   ]
+  ]
+ },
+ "r1": {
+  "who": "Riza (Recep Saglik)",
+  "text": "Emin misin?",
+  "dur": 1.2,
+  "session": "BwZJPSUsSNfVlGjvL3GQ",
+  "gen": "Vnr2XbZ74hBkdpZdxeM6",
+  "words": [
+   [
+    0.16,
+    0.4
+   ],
+   [
+    0.52,
+    1.04
+   ]
+  ]
+ },
+ "u2": {
+  "who": "Ufuk",
+  "text": "Absolutely.",
+  "dur": 1.36,
+  "session": "2zMUdStwGUlA1h9L3PsY",
+  "gen": "ekIbiQo6IK0AcszDP2UB",
+  "words": [
+   [
+    0.16,
+    1.36
+   ]
+  ]
+ },
+ "u3": {
+  "who": "Ufuk",
+  "text": "Ladders! Everybody, up the walls!",
+  "dur": 2.96,
+  "session": "YV1BlCWvJPtHsGhE3MlP",
+  "gen": "3XP5b9vsuZurSjwhgBTN",
+  "words": [
+   [
+    0.16,
+    0.8
+   ],
+   [
+    0.96,
+    1.68
+   ],
+   [
+    1.76,
+    1.92
+   ],
+   [
+    1.96,
+    2
+   ],
+   [
+    2.08,
+    2.96
+   ]
+  ]
+ },
+ "g1": {
+  "who": "Trojan guard (Nick)",
+  "text": "Excuse me. Where are you from?",
+  "dur": 2.32,
+  "session": "ogPI8BqypyhuYokuvKW0",
+  "gen": "traSHm6FKduUwyBLPvP5",
+  "words": [
+   [
+    0.16,
+    0.56
+   ],
+   [
+    0.64,
+    1.04
+   ],
+   [
+    1.28,
+    1.44
+   ],
+   [
+    1.52,
+    1.6
+   ],
+   [
+    1.68,
+    1.76
+   ],
+   [
+    1.92,
+    2.4
+   ]
+  ]
+ },
+ "u4": {
+  "who": "Ufuk",
+  "text": "...Kadıköy.",
+  "dur": 1.28,
+  "session": "zjQoFTYRt41PpqWPCfCK",
+  "gen": "3s7TmrBCVvuptCBLObrv",
+  "words": [
+   [
+    0.16,
+    1.04
+   ]
+  ]
+ },
+ "u5": {
+  "who": "Ufuk",
+  "text": "...Okay. Two weeks.",
+  "dur": 2.4,
+  "session": "2lGkSSR3LjecZtuIfIkH",
+  "gen": "fQazQn814QCwvhxwQNJx",
+  "words": [
+   [
+    "...Okay.",
+    0.222,
+    1.04
+   ],
+   [
+    "Two",
+    1.36,
+    1.52
+   ],
+   [
+    "weeks.",
+    1.6,
+    2.4
+   ]
+  ]
+ },
+ "alt_u1": {
+  "who": "Alt casting for Ufuk (Alan Ace)",
+  "text": "Ten years? I'd take that city in a week.",
+  "dur": 3.76,
+  "session": "OMAl4qTZ0oDxGbfpup6A",
+  "gen": "bhoWFW4d6SwI042Ytv4t"
+ }
 }
