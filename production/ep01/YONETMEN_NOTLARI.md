@@ -1,4 +1,4 @@
-# BEN OLSAM / IF IT WERE ME — Bölüm 1: TRUVA
+# SIRADAN ADAM / ORDINARY MAN — Bölüm 1: TRUVA
 ## Yönetmen ve sanat yönetmeni notları (demo, 56 sn)
 
 ### Tek cümlelik pitch
@@ -25,7 +25,7 @@ Kapanışta çay girdabıyla birlikte tekrar duyulur.
 **4. Komedi yapısı (bu bölümün ritmi).**
 Övünme (6.9 sn) → portal (17) → zafer pozu (21–26) → plan (26) → bitmeyen sur (30–36) → kibar Truvalı nöbetçi:
 “Excuse me. Where are you from?” (36.5) → sessizlik, “…Kadıköy.” (40) → merdiven geri devrilir (42–44) →
-yerde, kuşlar, çay hâlâ dolu, bir yudum (46–49) → “…Okay. Two weeks.” (49) → kart: TARİH 1 · UFUK 0.
+yerde, kuşlar, çay hâlâ dolu, bir yudum (46–49) → “…Okay. Two weeks.” (49) → kart: ORDINARY MAN · HISTORY 1 · UFUK 0.
 En büyük gülme “Kadıköy” sessizliğine bırakıldı: kamera sur tepesinden yarım saniye uzaklaşıp minicik Ufuk'u gösterir.
 
 **5. Ses ve müzik: tek melodi, iki çalgı.**
@@ -53,15 +53,13 @@ squash/stretch, kamera. Ufuk ve Rıza için 5 açılı, 12 ifadeli karakter kitl
   her bölümün sonuna eğitici bir kuyruk. Seri hem güldürsün hem öğretsin: “Merdiven değil, hile: tahta at.”
 
 ### Bilinen eksikler (dürüst liste)
-- **Seslendirme dosyaları indirilemedi:** ElevenLabs üretti, ama dosya sunucusu (elevenlabsusercontent.com) bu bulut
-  ortamının ağ politikasında kapalı. Film şimdilik müzik + efekt + gömülü altyazıyla. Ağız hareketleri gerçek kelime
-  zamanlamalarına göre yapıldı; dosyalar gelince `audio/make_audio.py` onları otomatik yerine koyup müziği altında
-  kısıyor, tek komutla yeniden kodlanır.
+- Seslendirme dosyaları gece bulut ortamının ağ politikası yüzünden indirilemedi; sabah yalnızca
+  elevenlabsusercontent.com adresine izin veren kişisel bir ortam açılıp indirildi ve miks tamamlandı.
 - Yerde yatan Ufuk'un yüz okunurluğu, toz bulutlarının düzlüğü, uzak gemilerin küçüklüğü: ikinci turda.
 - Truva'daki Yunan figürleri henüz tek tip; final seride kalkan desenleri ve kişilik farkları eklenmeli.
 
 ### Sonraki adımlar (önerim)
-1. Ağ izni → VO indir → final miks (10 dk iş).
-2. Türkçe dublaj: aynı sahne dosyası, `LINES.json`'a TR replikler; ağız zamanlamaları otomatik.
+1. Bölüm İngilizce, Türkçe altyazılı yayınlanır (karar).
+2. Ayrıca Türkçe dublaj: aynı sahne dosyası, `LINES.json`'a TR replikler; ağız zamanlamaları otomatik.
 3. Bölüm 2 adayı: **Napolyon / Rusya kışı** (“Ben olsam kışın girmezdim”) — dönem sanatı: ampir yağlı boya.
 4. Bölüm süresi hedefi: 60–90 sn dikey + yatay (Shorts/Reels/TikTok önce, sonra YouTube derlemesi).

@@ -1,4 +1,6 @@
-# BEN OLSAM... — Seri İncili (Taslak v0.1)
+# SIRADAN ADAM (ORDINARY MAN) — Seri İncili (Taslak v0.1)
+
+> Seri adı: **Sıradan Adam / Ordinary Man**. “Ben olsam…” kahramanın repliği. Bölümler İngilizce çekilir, Türkçe altyazılı yayınlanır.
 
 > Kafede her şeyi bilen bir adam, tarihin ve kurgunun büyük kararlarını eleştiriyor.
 > Evren de onu sözünün arkasında durmaya davet ediyor.

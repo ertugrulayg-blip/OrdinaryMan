@@ -52,8 +52,8 @@ pot.paint(); pot.incise(); pot.add_colour(); pot.fire()
 pot.age(mend=(760, Y(.70), 30, 20), misfire=(pot.TW * 0.78, Y(.40), 60), chips=6, roots=12)
 
 bands = [(Y(.326), Y(.576)), (Y(.576), Y(.606)), (Y(.606), Y(.728))]
-bf.panel((905, 52, 1872, 1028), title='BEN OLSAM · Bölüm 1: TRUVA', subtitle='Siyah figürlü amfora · iki friz açılmış hâli',
-         english='IF IT WERE ME · Ep. 1: TROY  —  "History 1, Ufuk 0", c. 1184 BC', greek='')
+bf.panel((905, 52, 1872, 1028), title='SIRADAN ADAM · Bölüm 1: TRUVA', subtitle='Siyah figürlü amfora · iki friz açılmış hâli',
+         english='ORDINARY MAN · Ep. 1: TROY  —  "History 1, Ufuk 0", c. 1184 BC', greek='')
 bf.rollout(pot, bands, 1388, 258, scale=0.82, half=0, caption='A yüzü · Akhalar surlara koşuyor; altta, çok geride: Ufuk', ticks=('0°', '180°'))
 bf.rollout(pot, bands, 1388, 630, scale=0.82, half=1, caption='B yüzü · Tarih çelengiyle bekliyor (ve hep kazanıyor)', ticks=('180°', '360°'))
 bf.legend(945, 1003, [('kil', 'clay'), ('siyah astar', 'black'), ('kazıma', 'incision'), ('kırmızı', 'red'), ('beyaz', 'white')])

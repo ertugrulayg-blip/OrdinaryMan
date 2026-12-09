@@ -1,4 +1,4 @@
-// ep01.js: "BEN OLSAM / IF IT WERE ME" - Episode 1 cold open: TROY. See STORYBOARD.md for the reads and timings.
+// ep01.js: "ORDINARY MAN / SIRADAN ADAM" - Episode 1 cold open: TROY. See STORYBOARD.md for the reads and timings.
 (() => {
   // dialogue, placed on the timeline (word timings from the generated voice lines, relative to `at`)
   const L = {
@@ -291,10 +291,10 @@
       push(); translate(560, 820); scale(gk); teaGlass(0, 0, 105, { saucer: true, spoon: true, level: .85 }); pop();
       if (t > 54.3) { const sp = (t - 54.3) * (t - 54.3) * 4; for (let i = 0; i < 3; i++) { boilSeed('csw' + i); const pts = []; for (let k = 0; k < 12; k++) { const a = sp + i * 2.1 + k * .5; pts.push([560 + Math.cos(a) * k * 3.2, 820 - 3.2 * 105 * .85 + 60 + Math.sin(a) * k * 1.4]); } inkLine(pts, 2, '#6E1A14', 'ink', .6); } }
     }
-    letter('BEN OLSAM', 1230, 430, 190, '#B4352A', { pop: seg(lt, .5, .75) * 2.2, stroke: '#F3EBDC', rot: -.03 });
-    letter('IF IT WERE ME', 1230, 590, 78, '#3A2A25', { pop: seg(lt, 1.0, 1.2) * 2.2, rot: -.02 });
-    letter('TARİH 1  ·  UFUK 0', 1230, 760, 58, '#3A2A25', { pop: seg(lt, 1.7, 1.9) * 2.2, rot: .02 });
-    letter('HISTORY 1  ·  UFUK 0', 1230, 840, 34, '#8A7A6A', { pop: seg(lt, 1.9, 2.1) * 2.2, rot: .02, ink: false });
+    letter('ORDINARY MAN', 1250, 430, 128, '#B4352A', { pop: seg(lt, .5, .75) * 2.2, stroke: '#F3EBDC', rot: -.03 });
+    letter('SIRADAN ADAM', 1230, 590, 70, '#3A2A25', { pop: seg(lt, 1.0, 1.2) * 2.2, rot: -.02 });
+    letter('HISTORY 1  ·  UFUK 0', 1230, 760, 58, '#3A2A25', { pop: seg(lt, 1.7, 1.9) * 2.2, rot: .02 });
+    letter('TARİH 1  ·  UFUK 0', 1230, 840, 34, '#8A7A6A', { pop: seg(lt, 1.9, 2.1) * 2.2, rot: .02, ink: false });
     flushLetters();
     if (lt < .5) iris(560, 700, lerp(0, 1500, easeIn(lt / .5)));
     if (lt > dur - .9) iris(560, 700, lerp(1500, 0, easeIn(seg(lt, dur - .9, dur - .1))));

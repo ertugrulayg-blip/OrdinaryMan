@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ben Olsam Bölüm 1</title>
+<title>Sıradan Adam Bölüm 1</title>
 <meta name="claude:search" content="Bir animasyon komedi dizisinin ilk bölüm demosu için sabah sunumu: 56 saniyelik film, yönetmen kararları, karakter kitleri, seslendirme seçimi, ek görseller ve sonraki adımlar. Antik Yunan siyah figür vazo renklerinde, kil turuncusu ve siyah bir film dosyası gibi görünür. Animatic, pitch deck, yapım dosyası.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
@@ -64,10 +64,10 @@ footer{font-size:14px;color:var(--mute)}
 <div class="meander"></div>
 <header class="band hero">
   <div class="wrap">
-    <h1>BEN OLSAM · Truva<small>If It Were Me, Bölüm 1 · 56 saniyelik demo · gece boyunca çekildi</small></h1>
+    <h1>Sıradan Adam · Truva<small>Ordinary Man, Bölüm 1 · İngilizce, Türkçe altyazılı · 56 saniye</small></h1>
     <p class="lede">Ufuk kahvede belgesele “On yıl mı? Ben o şehri bir haftada alırdım” diyor, çayın girdabından Truva'ya düşüyor ve merdivenli planı on beş saniyede çöküyor. Tarih 1, Ufuk 0.</p>
-    <div class="film"><video id="film" controls playsinline preload="metadata" poster="poster.jpg" src="ep01_truva.mp4"></video></div>
-    <div class="cap"><span><b>Ses:</b> kodla sentezlenen müzik ve efekt + gömülü altyazı</span><span><b>Seslendirme:</b> üretildi, indirilemedi (aşağıda)</span><span><b>Teknik:</b> p5.js + p5.brush, 12 fps “on twos”</span></div>
+    <div class="film"><video id="film" controls playsinline preload="metadata" poster="poster.jpg" src="ordinary_man_ep01_truva_EN_TRsub.mp4"></video></div>
+    <div class="cap"><span><b>Ses:</b> ElevenLabs seslendirme + kodla sentezlenen müzik ve efekt</span><span><b>Altyazı:</b> Türkçe, gömülü</span><span><b>Teknik:</b> p5.js + p5.brush, 12 fps “on twos”</span></div>
   </div>
 </header>
 <div class="meander"></div>
@@ -88,7 +88,7 @@ footer{font-size:14px;color:var(--mute)}
         <li><time>0:40</time><span>Sessizlik. “…Kadıköy.” Merdiven duvardan ayrılır</span></li>
         <li><time>0:44</time><span>Çöküş. Kuşlar. Bardak ayakta, bir yudum</span></li>
         <li><time>0:49</time><span>“…Okay. Two weeks.” Hüzünlü trombon</span></li>
-        <li><time>0:52</time><span>Kart: TARİH 1 · UFUK 0, ve son kez “Emin misin?”</span></li>
+        <li><time>0:52</time><span>Kart: ORDINARY MAN · HISTORY 1 · UFUK 0, ve son kez “Emin misin?”</span></li>
       </ol>
     </div>
     <div>
@@ -135,15 +135,15 @@ footer{font-size:14px;color:var(--mute)}
 <section class="band">
   <div class="wrap two">
     <div class="warn">
-      <h3>Takıldığım tek yer: seslendirme dosyaları</h3>
-      <p>Dokuz replik ElevenLabs'te üretildi ve ağız hareketleri gerçek kelime zamanlamalarına göre çizildi. Ama dosyaların indiği sunucu (<code>elevenlabsusercontent.com</code>) bu bulut ortamının ağ politikasında kapalı. Bu yüzden film şimdilik müzik, efekt ve gömülü altyazıyla.</p>
-      <p style="margin:0">Oturuma bu adres için bir izin isteği bıraktım. Onaylarsan dosyaları indirip <code>audio/make_audio.py</code> ile miksi yeniden kurarım: müzik konuşmanın altında otomatik kısılıyor, yaklaşık 10 dakikalık iş.</p>
+      <h3>Seslendirme ve altyazı</h3>
+      <p>Dokuz replik ElevenLabs'te üretildi; ağız hareketleri gerçek kelime zamanlamalarına göre çizildi. Gece dosya sunucusu bu bulut ortamında kapalıydı; sabah yalnızca <code>elevenlabsusercontent.com</code> adresine izin veren kişisel bir ortam açıldı ve dosyalar indirildi.</p>
+      <p style="margin:0">Miks <code>audio/make_audio.py</code> ile kuruluyor: müzik konuşmanın altında otomatik kısılıyor, anlatıcının sesi TV'den geliyormuş gibi daraltılıyor. Türkçe ve İngilizce altyazı dosyaları <code>subs/</code> altında.</p>
     </div>
     <div>
       <h2>Sonraki adımlar</h2>
       <ol class="next">
-        <li>Ağ izni, seslendirme indirme ve final miks.</li>
-        <li>Türkçe dublaj: aynı sahne dosyası, yalnızca replikler değişir.</li>
+        <li>Türkçe dublajlı sürüm: aynı sahne dosyası, yalnızca replikler değişir; ağız zamanlamaları otomatik.</li>
+        <li>Ufuk için alternatif ses (Alan Ace) ile karşılaştırma kesimi.</li>
         <li>İkinci tur rötuş: yerde yatan Ufuk'un yüzü, toz bulutları, Yunan askerlerine kişilik.</li>
         <li>Bölüm 2 adayı: Napolyon ve Rusya kışı, “Ben olsam kışın girmezdim”.</li>
         <li>Format: 60–90 sn, önce Shorts/Reels/TikTok için dikey kurgu.</li>
