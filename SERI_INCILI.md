@@ -88,6 +88,47 @@ Ufuk kartalı ikna eder, yüzükle güpegündüz Mordor'a uçar. Kilometrelerce 
 
 ---
 
+## 5b. Pilot Adayı: "Truva" (telif riski yok, dünya çapında bilinen bir konu)
+
+**Kafe:** Kerem bir belgesel izliyor: "On yıl boyunca bir şehri kuşatmışlar ya!" Ufuk:
+> "On yıl mı? Ben olsam bir haftada alırdım. Toplarsın adamları, surlara yüklenirsin, biter."
+
+**Işınlanma:** Ufuk, Akha ordugâhında, Odysseus'un çadırına düşer. Elinde çay bardağı, üstünde hırka. Askerler onu Delfi'den gelmiş bir kâhin sanır. Ufuk bunu düzeltmez.
+
+**1. Deneme: Cepheden saldırı**
+Ufuk komutayı ister, alır. "Herkes merdivenlere!" Merdivenler surların yarısına bile yetmiyor. Yukarıdan ok, taş, kaynar yağ yağıyor. Ufuk merdivenin tepesinde tek başına asılı kalıyor. Bir Truvalı nöbetçi ona elini uzatıp kibarca *"Sen nerelisin?"* diye soruyor. "…Kadıköy."
+→ **Ders:** Truva surları gerçekten devasaydı. Destanda tanrılar inşa etmiş, gerçek kazılarda da (Truva VI) çok sağlam çıktı.
+
+**2. Deneme: Tünel**
+"Tamam, altından geçeriz." Bütün gece kazılıyor. Tünel ana kayaya çarpıyor: şehir kayalık bir tepenin üstünde. Ufuk yönü kaybediyor ve yanlışlıkla Akha ordugâhının ortasındaki erzak çadırından çıkıyor. Bütün tahıl stoku çöküyor.
+→ **Ders:** Şehir tepeye bilerek kurulmuş. Coğrafya savunmanın yarısı.
+
+**3. Deneme: Abluka, aç bırakma**
+"O zaman beklerim, aç kalsınlar." Truva'nın erzak yolu açık, müttefikler arkadan yiyecek getiriyor. Akhalar ise her şeyi gemiyle taşımak zorunda. Sonunda aç kalan Truvalılar değil, Ufuk'un kendi ordusu oluyor. Salgın çıkıyor, askerler isyan ediyor. Ufuk bir sabah bir sandalla denize bırakılıyor.
+→ **Ders:** Kuşatma, kuşatanı da tüketir. On yıl sürmesinin sebebi bu.
+
+**Duygusal ara: Kassandra**
+Sandal kıyıya vuruyor. Ufuk Truva tarafında, surların dibinde Kassandra'yla karşılaşıyor. Kassandra'nın da derdi aynı: kimse onu dinlemiyor.
+> Ufuk: "Kimse beni dinlemiyor."
+> Kassandra: "Beni de."
+> (Sessizlik.)
+> Kassandra: "Ama ben haklıyım."
+> Ufuk: "…Ben de… şey. Sen devam et."
+
+Dizinin en kalpli anı olabilir: aynı dert, tam ters sebep.
+
+**Aydınlanma:** Ertesi sabah Akhaların gittiğini, kumsalda devasa bir tahta atın kaldığını görür. Ufuk güler: *"Kimse bu kadar saf olamaz."* Truvalılar atı içeri çeker. Gece kapılar açılır. Ufuk elindeki çay bardağıyla izler:
+> "…Güçle olmuyorsa akılla. O yüzden öyle yapmışlar."
+
+**Dönüş:** Kafeye iner, saçında yanık, sandaletinde kum.
+> Ufuk: "Tamam, Akhalar haklıydı. Ama Truvalılar da o atı içeri almasaydı…"
+> Rıza Abi (bardağı doldurur): *"Emin misin?"*
+→ Bir sonraki bölüme köprü: **"Truva II: At"**. Ufuk bu sefer Truva tarafında, atı içeri almamak için uğraşıyor. (Her denemede at başka bir yoldan giriyor ya da daha kötü bir şey oluyor.)
+
+**"Gerçekte ne oldu?" kartı:** Truva gerçek bir şehir. Bugün Türkiye'de, Çanakkale yakınındaki Hisarlık Tepesi'nde. Tahta at İlyada'da geçmez. Odysseia'da ve Aeneis'te anlatılır. Atın gerçek olup olmadığını kimse bilmiyor.
+
+---
+
 ## 6. Bölüm Fikirleri
 
 ### Tarih (telif riski yok)
