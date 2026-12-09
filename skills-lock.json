@@ -1,10 +1,87 @@
 {
   "skills": {
+    "anidoodle": {
+      "commit": "4c782c89199ed27ab6394b9b1a744eb61e9fc159",
+      "computedHash": "641267ee79f051260602f522a88e6691860c2ab5ad0397b9394c34a4c1064c40",
+      "skillPath": "skills/anidoodle/SKILL.md",
+      "source": "alexgreensh/anidoodle",
+      "sourceType": "github"
+    },
+    "claude绘图": {
+      "commit": "6af36dc717b63d6ddafb54d2eaa120cacd99ab4d",
+      "computedHash": "cc2626f711c9604c5ec5c73c4e4cf01ef342a1899c2853f2adf1770dc6a9ced1",
+      "skillPath": "SKILL.md",
+      "source": "cloveric/claude-drawing-skill",
+      "sourceType": "github"
+    },
+    "handdraw-skill": {
+      "commit": "d9f137b6072afdb3e3480ca6e47cb1a0362504bb",
+      "computedHash": "6f1c6526f86ed448846f044d54c03c68b97e4b464050beff1952ac90c213fd3f",
+      "skillPath": "SKILL.md",
+      "source": "ToBeWin/HandDraw-Skill",
+      "sourceType": "github"
+    },
+    "huashu-art-motion": {
+      "commit": "a6fccc853406f7e5ba844010098817ec31164ffd",
+      "computedHash": "1e7703f264ad40e99362c065bb4a7a5aa8983104d90a0d98f835a1cebd45a0b8",
+      "skillPath": "SKILL.md",
+      "source": "alchaincyf/huashu-art-motion",
+      "sourceType": "github"
+    },
     "hyperframes": {
       "commit": "66c4118583958f660fcbf54098413536b321afd7",
       "computedHash": "4b99c1bcfa2e9c8498ef5b2ae9d8bb83fd92497f7f0aa13b03611a45ead0377a",
       "skillPath": "skills/hyperframes/SKILL.md",
       "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "javascript-animation": {
+      "commit": "096fc18e7db291ea4e00f124df5da370113156b6",
+      "computedHash": "c1fa5b33e26da174db6ab10b7a831fa13b96e5fd2aa8469bc72211633bef6b11",
+      "skillPath": "skills/javascript-animation/SKILL.md",
+      "source": "iart-ai/javascript-animation-skills",
+      "sourceType": "github"
+    },
+    "manim-composer": {
+      "commit": "cef045011722d285692e3381d12d4d637da56e18",
+      "computedHash": "e6d151341a7be977e3fd41234bf75f7521da4dd2d9029f7a47de645ca94b3669",
+      "skillPath": "skills/manim-composer/SKILL.md",
+      "source": "adithya-s-k/manim_skill",
+      "sourceType": "github"
+    },
+    "manimce-best-practices": {
+      "commit": "cef045011722d285692e3381d12d4d637da56e18",
+      "computedHash": "72d195ae744e610814cc951fd3475a392d9c2dd47e0cc6d0af97874cf9bd85bc",
+      "skillPath": "skills/manimce-best-practices/SKILL.md",
+      "source": "adithya-s-k/manim_skill",
+      "sourceType": "github"
+    },
+    "manimgl-best-practices": {
+      "commit": "cef045011722d285692e3381d12d4d637da56e18",
+      "computedHash": "8523911931b818f8d4d927e527b54ec1049292a0bf899e0544805264a2e64360",
+      "skillPath": "skills/manimgl-best-practices/SKILL.md",
+      "source": "adithya-s-k/manim_skill",
+      "sourceType": "github"
+    },
+    "motion": {
+      "commit": "947825034fd38cd3e607ffdd981e86c760152966",
+      "computedHash": "6780f2236d71b1ff556f507f5c70e46b5c786098afe52841dc9e9749fbf43993",
+      "skillPath": "SKILL.md",
+      "source": "LunaAI519/motion-skill",
+      "sourceType": "github"
+    },
+    "motion-design": {
+      "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "computedHash": "be5bc38a720ec04b0c78ebf33b30e2bc8fde2d0cb3c5d4f37d383059d341802f",
+      "skillPath": "skills/motion-design/SKILL.md",
+      "source": "LottieFiles/motion-design-skill",
+      "sourceType": "github"
+    },
+    "soundtrack": {
+      "commit": "096fc18e7db291ea4e00f124df5da370113156b6",
+      "computedHash": "e4e45a3dbd48f597ae348dbc5b1c21029d75dd9f0bf684055adb29a340717bb8",
+      "skillPath": "skills/soundtrack/SKILL.md",
+      "source": "iart-ai/javascript-animation-skills",
       "sourceType": "github"
     }
   },
