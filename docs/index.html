@@ -47,6 +47,7 @@ h3{font-size:19px;font-weight:700;line-height:1.3;margin-bottom:6px}
 .title p{max-width:58ch;color:#d9d1c0;font-size:clamp(17px,1.6vw,20px);margin:16px 0 0}
 .film{position:relative;margin-top:clamp(36px,5vw,60px);background:#0b1224;border-radius:14px;padding:clamp(6px,1vw,12px);box-shadow:0 30px 60px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06)}
 .film video{width:100%;aspect-ratio:16/9;background:#000;border-radius:8px}
+.eplabel{position:relative;margin-top:clamp(36px,5vw,60px);font:400 clamp(20px,2.4vw,30px)/1.1 Anton,sans-serif;letter-spacing:.04em;color:var(--paper);text-transform:uppercase}.eplabel span{display:inline-block;background:var(--tea);color:#fff;padding:6px 12px 5px;border-radius:6px;margin-right:12px}.eplabel+.film{margin-top:16px}
 .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:18px;font-size:14.5px;color:#c8c0ad;position:relative}
 .facts b{color:var(--paper);font-weight:600}
 
@@ -80,7 +81,7 @@ figure{margin:0}
 figure img,figure video{width:100%;border-radius:12px;border:1px solid var(--rule);background:#fff}
 figcaption{font-size:14.5px;color:var(--mute);margin-top:9px}
 figcaption b{color:var(--ink)}
-.g-key{grid-column:span 7}.g-real{grid-column:span 5}.g-cast{grid-column:span 6}.g-faces{grid-column:span 6}
+.g-wide{grid-column:span 12}.g-key{grid-column:span 7}.g-real{grid-column:span 5}.g-cast{grid-column:span 6}.g-faces{grid-column:span 6}
 
 /* ---- styles */
 .styles{background:var(--navy);color:var(--paper)}
@@ -99,6 +100,13 @@ figcaption b{color:var(--ink)}
 .pick b{display:block;color:var(--must);font:400 18px/1.2 Anton,sans-serif;letter-spacing:.06em;margin-bottom:6px}
 .pick p{margin:0;color:#d9d1c0;font-size:15px}
 
+.poll{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:20px;box-shadow:0 20px 40px -30px rgba(20,33,61,.5)}
+.ph{display:flex;flex-direction:column;gap:4px;margin-bottom:14px}.ph b{color:var(--tea)}.ph span{font-weight:700;font-size:19px;line-height:1.3}
+.opt{position:relative;display:flex;justify-content:space-between;align-items:center;width:100%;margin:8px 0;padding:13px 16px;border:2px solid var(--navy);border-radius:12px;background:#fff;font:600 16px Inter,sans-serif;color:var(--navy);cursor:pointer;overflow:hidden;text-align:left}
+.opt i{position:absolute;inset:0 auto 0 0;width:0;background:rgba(217,162,58,.45);transition:width .6s ease}
+.opt span,.opt em{position:relative}.opt em{font-style:normal;opacity:0}
+.voted .opt em{opacity:1}.voted .opt{cursor:default}.opt.me{border-color:var(--tea)}
+.pf{font-size:13.5px;color:var(--mute);margin-top:10px}
 /* ---- how + next */
 .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:32px}
 .next{padding-left:1.2em;margin:24px 0 0}
@@ -106,7 +114,7 @@ figcaption b{color:var(--ink)}
 footer{background:var(--navy);color:#c8c0ad;padding:44px 0;font-size:14px}
 footer .quote{color:var(--must);font-size:clamp(22px,2.6vw,30px);margin-bottom:10px}
 
-@media (max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}.g-key,.g-real,.g-cast,.g-faces{grid-column:span 12}.top nav{display:none}}
+@media (max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}.g-wide,.g-key,.g-real,.g-cast,.g-faces{grid-column:span 12}.top nav{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -115,16 +123,16 @@ footer .quote{color:var(--must);font-size:clamp(22px,2.6vw,30px);margin-bottom:1
 <header class="hero">
   <div class="wrap">
     <div class="top"><span>Animasyon dizisi · pilot sunumu</span>
-      <nav><a href="#fikir">Fikir</a><a href="#bolum">Bölüm 1</a><a href="#dunya">Görsel dünya</a><a href="#tarzlar">10 tarz</a><a href="#sonra">Sırada</a></nav></div>
+      <nav><a href="#fikir">Fikir</a><a href="#bolum">Bölüm 1</a><a href="#dunya">Görsel dünya</a><a href="#tarzlar">10 tarz</a><a href="#topluluk">Topluluk</a><a href="#sonra">Sırada</a></nav></div>
     <div class="title">
       <h1>Sıradan Adam<span>Ordinary Man</span></h1>
       <div class="quote">“Ben olsam şöyle yapardım…”</div>
       <p>Kahvede her şeyi bilen bir adam, tarihin büyük kararlarını eleştiriyor. Evren de onu sözünün arkasında durmaya davet ediyor. Her bölüm aynı sonla biter: tarih haklıymış.</p>
     </div>
+    <div class="eplabel"><span>Pilot bölüm</span> Truva · “Ben o şehri bir haftada alırdım”</div>
     <div class="film">
       <video controls playsinline preload="metadata" poster="media/poster.jpg" src="media/ordinary_man_ep01_truva_EN_TRsub.mp4"></video>
     </div>
-    <div class="facts"><span><b>Bölüm 1 · Truva</b></span><span>İngilizce seslendirme, Türkçe altyazı</span><span>56 saniyelik pilot</span><span>Hedef: global izleyici</span></div>
   </div>
 </header>
 
@@ -192,9 +200,10 @@ footer .quote{color:var(--must);font-size:clamp(22px,2.6vw,30px);margin-bottom:1
 <section id="dunya">
   <div class="wrap">
     <span class="num">03 · Görsel dünya</span>
-    <h2>Kadro, afiş ve “Gerçekte ne oldu?”</h2>
+    <h2>Gerçek Ufuk, kadro ve “Gerçekte ne oldu?”</h2>
     <p class="lede">Her bölümün sonunda kısa bir el çizimi kart, olayın gerçek tarihini anlatır. Dizinin öğreten yanı burada.</p>
     <div class="gal">
+      <figure class="g-wide"><img src="media/ufuk_gercek.jpg" alt="Ufuk'un fotogerçekçi canlandırması: hardal ceketli, bıyıklı, kel adam Kadıköy'de bir kahvede çay bardağı kaldırıyor" loading="lazy"><figcaption><b>Gerçek hayatta Ufuk.</b> Karakterin fotogerçekçi canlandırması, Gemini (Nano Banana Pro) ile üretildi. Oyuncu seçimi, canlı çekim tanıtımlar ve sosyal medya için referans.</figcaption></figure>
       <figure class="g-key"><img src="media/keyart.jpg" alt="Siyah figür vazo üslubunda Bölüm 1 afişi: Ufuk Truva surlarının önünde" loading="lazy"><figcaption><b>Bölüm 1 afişi.</b> Attika siyah figür vazo üslubu.</figcaption></figure>
       <figure class="g-real"><video controls playsinline preload="none" poster="media/gercekte.jpg" src="media/gercekte_ne_oldu.mp4"></video><figcaption><b>“Gerçekte ne oldu?”</b> Bölüm sonu el çizimi bilgi kartı.</figcaption></figure>
       <figure class="g-cast"><img src="media/cast.jpg" alt="Kadro: Ufuk, Rıza ve çay bardağı" loading="lazy"><figcaption><b>Kadro.</b> Ufuk, Rıza ve dizinin marka nesnesi: ince belli bardak.</figcaption></figure>
@@ -217,9 +226,31 @@ footer .quote{color:var(--must);font-size:clamp(22px,2.6vw,30px);margin-bottom:1
   </div>
 </section>
 
+<section id="topluluk">
+  <div class="wrap">
+    <span class="num">05 · Topluluk</span>
+    <h2>Ufuk bir dahaki sefere nereye düşsün?</h2>
+    <p class="lede">Dizinin sorusu zaten izleyiciye ait: “Sen olsan ne yapardın?” Her bölümün sonunda Ufuk kameraya döner ve sıradaki olayı izleyiciye sorar. En çok oy alan olay bir sonraki bölüm olur. Böylece izleyici seyirci olmaktan çıkıp dizinin ortağı olur, ve her yorum bir sonraki bölümün reklamına dönüşür.</p>
+    <div class="grid2">
+      <div class="poll" id="poll">
+        <div class="ph"><b>@siradanadam</b><span>Ufuk'un sıradaki durağı neresi olsun? 🍵</span></div>
+        <div id="opts"></div>
+        <div class="pf" id="pf">Oy vermek için bir seçeneğe dokunun</div>
+      </div>
+      <ol class="steps">
+        <li><div><h3>Bölüm sonu sorusu</h3><p>Skor tabelasından sonra Ufuk çayını kaldırır: “Next time? You choose.” Yorumlara ya da ankete yönlendirir.</p></div></li>
+        <li><div><h3>Üç seçenekli anket</h3><p>Instagram hikâye anketi, YouTube topluluk anketi, TikTok'ta “yorumlara yaz”. Üç olay, bir hafta süre.</p></div></li>
+        <li><div><h3>Seçenekleri tarz önizlemesi ile sun</h3><p>Her seçenek, yukarıdaki tarz denemelerinden 5 saniyelik bir klip olarak gösterilir. İzleyici sadece olayı değil, o dünyanın görüntüsünü de seçer.</p></div></li>
+        <li><div><h3>Seçeni bölümde an</h3><p>Bölüm başında: “Bu bölümü siz seçtiniz.” En iyi “ben olsam…” yorumu Ufuk'un ağzından bölüme girer, yorumu yazan jenerikte anılır.</p></div></li>
+        <li><div><h3>Kaybedenler de içerik olur</h3><p>Az farkla kaybeden olay için kısa bir “fragman” yayınlanır: bir sonraki ankette yeniden yarışır.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <section id="nasil">
   <div class="wrap">
-    <span class="num">05 · Nasıl yapıldı</span>
+    <span class="num">06 · Nasıl yapıldı</span>
     <h2>Kamera yok, çizim modeli yok, sadece kod</h2>
     <p class="lede">Her kare koddan çizildi. Bu sayede her şey tekrar üretilebilir, düzenlenebilir ve bölümden bölüme tutarlı kalır.</p>
     <div class="tools">
@@ -233,7 +264,7 @@ footer .quote{color:var(--must);font-size:clamp(22px,2.6vw,30px);margin-bottom:1
 
 <section id="sonra" class="ep">
   <div class="wrap">
-    <span class="num">06 · Sırada ne var</span>
+    <span class="num">07 · Sırada ne var</span>
     <h2>Pilottan sezona</h2>
     <ol class="next">
       <li><b>Ana tarzı seçmek.</b> Tek bir tarzla mı gidilecek, yoksa her dönem kendi tarzında mı anlatılacak?</li>
@@ -283,6 +314,16 @@ if (!reduce && "IntersectionObserver" in window) {
   }), { threshold: 0.5 });
   vids.forEach(v => io.observe(v));
 }
+
+const O=[["🚢 Titanik, 1912",38],["🌙 Ay'a iniş, 1969",27],["⛵ Gemiler karadan, 1453",35]];
+const box=document.getElementById("opts"),pl=document.getElementById("poll"),pf=document.getElementById("pf");
+function draw(pick){box.innerHTML="";const tot=O.reduce((a,o)=>a+o[1],0);
+O.forEach(([t,n],i)=>{const b=document.createElement("button");b.className="opt"+(pick===i?" me":"");const pc=Math.round(100*n/tot);
+b.innerHTML=`<i></i><span>${t}</span><em>%${pc}</em>`;b.onclick=()=>{if(pl.classList.contains("voted"))return;O[i][1]++;try{localStorage.setItem("om_vote",i)}catch(e){}draw(i)};box.appendChild(b);
+if(pick!==undefined)requestAnimationFrame(()=>b.querySelector("i").style.width=pc+"%")});
+if(pick!==undefined){pl.classList.add("voted");pf.textContent="Örnek anket · gerçek sayılar yayından sonra"}}
+let prev=null;try{prev=localStorage.getItem("om_vote")}catch(e){}
+if(prev!==null){O[+prev][1]++;draw(+prev)}else draw();
 </script>
 </body>
 </html>
