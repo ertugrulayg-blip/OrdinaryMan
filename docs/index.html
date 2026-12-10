@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sıradan Adam · Ordinary Man · Proje sunumu</title>
+<meta name="description" content="Sıradan Adam (Ordinary Man): kahvede “ben olsam…” diyen Ufuk her bölüm tarihin içine düşer ve tarih her seferinde haklı çıkar. Pilot bölüm ve 10 görsel tarz denemesi.">
+<meta property="og:title" content="Sıradan Adam · Ordinary Man">
+<meta property="og:description" content="Kahvede “ben olsam…” diyen adam, tarihin içine düşer. Pilot bölüm: Truva. Artı 10 görsel tarz denemesi.">
+<meta property="og:image" content="media/poster.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M18 8h28l-4 22 4 26H18l4-26z' fill='%23f4e3c3' stroke='%2314213d' stroke-width='4'/%3E%3Cpath d='M22 32h20l2 22H20z' fill='%23b0451f'/%3E%3C/svg%3E">
+<style>
+/* VOICE  a creator's pitch: confident, warm, a little cheeky, like the show
+   IDEA   the café table: cream paper, tea red, Ufuk's mustard jacket, a navy scoreboard
+   TYPE   Anton (titles), Playfair italic (his lines), Inter (text), all self-hosted
+   LAYOUT film first; then numbered sections; the 10 styles as a gallery that plays when it scrolls in */
+@font-face{font-family:Anton;src:url(fonts/Anton-400.woff) format("woff");font-display:swap}
+@font-face{font-family:Playfair;font-style:italic;font-weight:700;src:url(fonts/PlayfairDisplay-700i.woff) format("woff");font-display:swap}
+@font-face{font-family:Inter;font-weight:100 900;src:url(fonts/Inter-var.woff) format("woff");font-display:swap}
+:root{--paper:#f4e9d4;--card:#fbf4e6;--ink:#1b1a22;--mute:#5d5547;--rule:#e0d2b6;--tea:#b0451f;--must:#d9a23a;--navy:#14213d;--navy2:#1d2d52}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:var(--tea)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(20px,4vw)}
+section{padding:clamp(56px,8vw,110px) 0}
+h1,h2,h3{margin:0}
+h2{font:400 clamp(38px,5.6vw,68px)/1 Anton,Impact,sans-serif;letter-spacing:.01em;text-transform:uppercase;color:var(--navy)}
+h3{font-size:19px;font-weight:700;line-height:1.3;margin-bottom:6px}
+.num{display:inline-block;font:400 18px/1 Anton,sans-serif;letter-spacing:.12em;color:var(--tea);margin-bottom:14px}
+.lede{font-size:clamp(18px,1.7vw,21px);max-width:60ch;color:var(--mute);margin:18px 0 0}
+.quote{font:italic 700 clamp(24px,3vw,36px)/1.25 Playfair,Georgia,serif;color:var(--tea)}
+
+/* ---- hero */
+.hero{background:var(--navy);color:var(--paper);padding:clamp(28px,4vw,48px) 0 clamp(60px,8vw,100px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40% -10% auto auto;width:70vw;height:70vw;background:repeating-conic-gradient(from 0deg,rgba(217,162,58,.10) 0 5deg,transparent 5deg 10deg);border-radius:50%;pointer-events:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#c8c0ad;position:relative}
+.top nav{display:flex;gap:clamp(12px,2vw,26px);flex-wrap:wrap}
+.top a{color:#e9dfc9;text-decoration:none}
+.top a:hover{color:var(--must)}
+.title{position:relative;margin-top:clamp(40px,6vw,80px)}
+.title h1{font:400 clamp(64px,13vw,190px)/.86 Anton,Impact,sans-serif;letter-spacing:.01em;color:var(--must)}
+.title h1 span{display:block;color:var(--paper);font-size:.42em;letter-spacing:.24em;margin-top:.35em}
+.title .quote{color:#f2c98a;margin-top:28px;max-width:26ch}
+.title p{max-width:58ch;color:#d9d1c0;font-size:clamp(17px,1.6vw,20px);margin:16px 0 0}
+.film{position:relative;margin-top:clamp(36px,5vw,60px);background:#0b1224;border-radius:14px;padding:clamp(6px,1vw,12px);box-shadow:0 30px 60px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06)}
+.film video{width:100%;aspect-ratio:16/9;background:#000;border-radius:8px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:18px;font-size:14.5px;color:#c8c0ad;position:relative}
+.facts b{color:var(--paper);font-weight:600}
+
+/* ---- idea */
+.grid2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:start;margin-top:36px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--rule)}
+.steps li::before{content:counter(s);font:400 26px/1 Anton,sans-serif;color:var(--tea)}
+.steps p{margin:0;color:var(--mute)}
+.cards{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:20px 22px}
+.card p{margin:0;color:var(--mute)}
+.ufuk{background:var(--must);color:var(--navy);border-color:transparent}
+.ufuk p{color:#3b2c10}
+
+/* ---- episode */
+.ep{background:var(--card);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.beats{list-style:none;margin:0;padding:0}
+.beats li{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px dashed var(--rule)}
+.beats time{font-weight:700;color:var(--tea);font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.score{display:inline-flex;gap:0;margin-top:26px;border-radius:10px;overflow:hidden;font:400 22px/1 Anton,sans-serif;letter-spacing:.08em}
+.score span{padding:12px 16px;background:var(--navy);color:var(--paper)}
+.score span:last-child{background:var(--tea)}
+
+/* ---- art */
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;margin-top:36px}
+figure{margin:0}
+figure img,figure video{width:100%;border-radius:12px;border:1px solid var(--rule);background:#fff}
+figcaption{font-size:14.5px;color:var(--mute);margin-top:9px}
+figcaption b{color:var(--ink)}
+.g-key{grid-column:span 7}.g-real{grid-column:span 5}.g-cast{grid-column:span 6}.g-faces{grid-column:span 6}
+
+/* ---- styles */
+.styles{background:var(--navy);color:var(--paper)}
+.styles h2{color:var(--must)}
+.styles .lede{color:#c8c0ad}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px;margin-top:40px}
+.st{background:var(--navy2);border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.06)}
+.st video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000;cursor:pointer}
+.st .in{padding:14px 18px 18px}
+.st .k{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--must)}
+.st h3{font-size:19px;margin:6px 0 4px;color:#fff}
+.st p{margin:0;font-size:15px;color:#c8c0ad}
+.tool{color:#8ea0c9}
+.pick{margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.pick div{border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:16px 18px}
+.pick b{display:block;color:var(--must);font:400 18px/1.2 Anton,sans-serif;letter-spacing:.06em;margin-bottom:6px}
+.pick p{margin:0;color:#d9d1c0;font-size:15px}
+
+/* ---- how + next */
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:32px}
+.next{padding-left:1.2em;margin:24px 0 0}
+.next li{margin-bottom:10px}
+footer{background:var(--navy);color:#c8c0ad;padding:44px 0;font-size:14px}
+footer .quote{color:var(--must);font-size:clamp(22px,2.6vw,30px);margin-bottom:10px}
+
+@media (max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}.g-key,.g-real,.g-cast,.g-faces{grid-column:span 12}.top nav{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top"><span>Animasyon dizisi · pilot sunumu</span>
+      <nav><a href="#fikir">Fikir</a><a href="#bolum">Bölüm 1</a><a href="#dunya">Görsel dünya</a><a href="#tarzlar">10 tarz</a><a href="#sonra">Sırada</a></nav></div>
+    <div class="title">
+      <h1>Sıradan Adam<span>Ordinary Man</span></h1>
+      <div class="quote">“Ben olsam şöyle yapardım…”</div>
+      <p>Kahvede her şeyi bilen bir adam, tarihin büyük kararlarını eleştiriyor. Evren de onu sözünün arkasında durmaya davet ediyor. Her bölüm aynı sonla biter: tarih haklıymış.</p>
+    </div>
+    <div class="film">
+      <video controls playsinline preload="metadata" poster="media/poster.jpg" src="media/ordinary_man_ep01_truva_EN_TRsub.mp4"></video>
+    </div>
+    <div class="facts"><span><b>Bölüm 1 · Truva</b></span><span>İngilizce seslendirme, Türkçe altyazı</span><span>56 saniyelik pilot</span><span>Hedef: global izleyici</span></div>
+  </div>
+</header>
+
+<main>
+<section id="fikir">
+  <div class="wrap">
+    <span class="num">01 · Fikir</span>
+    <h2>Kibir, sonra yenilgi, sonra bir şey öğrenmek</h2>
+    <p class="lede">Ufuk bir konuya “ben olsam…” diye girer, çaycı Rıza bardağı doldururken “Emin misin?” diye sorar ve Ufuk o olayın içine düşer. Kendi planını dener ve her seferinde mantıklı bir sebeple kaybeder. İzleyici gülerken asıl kararın neden öyle verildiğini de öğrenir.</p>
+    <div class="grid2">
+      <ol class="steps">
+        <li><div><h3>Kafede soğuk açılış</h3><p>Bir tartışma, Ufuk araya girer: “Ben olsam…”</p></div></li>
+        <li><div><h3>Işınlanma</h3><p>“Emin misin?” Çay bardağında girdap. Ufuk olay yerine düşer, elinde hâlâ bardak.</p></div></li>
+        <li><div><h3>Üç deneme</h3><p>En bariz plan, düzeltilmiş plan, en uç plan. Her biri büyüyen bir felaket.</p></div></li>
+        <li><div><h3>Aydınlanma</h3><p>Gerçek kahraman asıl planı uygular, işe yarar. “…Haa. O yüzden öyle yapmışlar.”</p></div></li>
+        <li><div><h3>Dönüş</h3><p>Kafeye geri döner, alçakgönüllü bir şey söyleyecekken: “Ama ben olsam…” Kararma.</p></div></li>
+      </ol>
+      <div class="cards">
+        <div class="card ufuk"><h3>Ufuk</h3><p>35–45 yaşında, kel, tepede tek perçem, büyük burun, kalın siyah bıyık, hardal ceket. Wikipedia'nın ilk paragrafını okuyup uzman kesilir. Ama gerçekten meraklı ve cesurdur: gidip dener.</p></div>
+        <div class="card"><h3>Çaycı Rıza</h3><p>Az konuşur, çok bilir. Dizinin imzası onun sorusu: “Emin misin?” Sezonun gizemi: Rıza kim?</p></div>
+        <div class="card"><h3>Tekrarlanan espriler</h3><p>Her evrene çay bardağıyla düşmek. Biri “Nerelisin?” diye sorar, cevap: “Kadıköy.” Bölüm sonu skor tabelası: Tarih 1, Ufuk 0.</p></div>
+        <div class="card"><h3>Altın kural</h3><p>Her başarısızlık, o planın gerçekte neden seçilmediğine dayanır. Saçma kaza değil, mantıklı ceza.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bolum" class="ep">
+  <div class="wrap">
+    <span class="num">02 · Pilot bölüm</span>
+    <h2>Truva: “Ben o şehri bir haftada alırdım”</h2>
+    <p class="lede">Ufuk belgeseldeki on yıllık kuşatmaya güler. Çayın girdabından Akha kampına düşer, merdivenli planı on beş saniyede çöker. Kahve sıcak ve tam renkli. Truva ise bir Attika siyah figür vazosu: kil zemin, siyah figürler, kazıma çizgiler.</p>
+    <div class="grid2">
+      <ol class="beats">
+        <li><time>0:01</time><span>TV belgeseli: “For ten long years…”</span></li>
+        <li><time>0:07</time><span>Ufuk: “Ten years? I'd take that city in a week.”</span></li>
+        <li><time>0:13</time><span>Rıza çayı doldurur: “Emin misin?” · “Absolutely.”</span></li>
+        <li><time>0:17</time><span>Bardakta girdap, renkler vazo kiline döner</span></li>
+        <li><time>0:21</time><span>Akha kampına düşüş, bardak hâlâ dolu</span></li>
+        <li><time>0:26</time><span>“Ladders! Everybody, up the walls!”</span></li>
+        <li><time>0:30</time><span>Bitmeyen sur, oklar, kamera yukarı tırmanır</span></li>
+        <li><time>0:36</time><span>Kibar Truvalı nöbetçi: “Excuse me. Where are you from?”</span></li>
+        <li><time>0:40</time><span>“…Kadıköy.” Merdiven duvardan ayrılır</span></li>
+        <li><time>0:44</time><span>Çöküş. Kuşlar. Bardak ayakta, bir yudum</span></li>
+        <li><time>0:49</time><span>“…Okay. Two weeks.” Hüzünlü trombon</span></li>
+        <li><time>0:52</time><span>Kart: ORDINARY MAN · HISTORY 1 · UFUK 0</span></li>
+      </ol>
+      <div>
+        <table>
+          <thead><tr><th>Rol</th><th>Ses</th><th>Neden</th></tr></thead>
+          <tbody>
+            <tr><td><b>Anlatıcı</b></td><td>Giles</td><td>Ağırbaşlı belgesel tonu, TV'den geldiği için bandı daraltılmış</td></tr>
+            <tr><td><b>Ufuk</b></td><td>Serhat Topcu</td><td>Rahat, kendinden emin, Türk aksanlı İngilizce</td></tr>
+            <tr><td><b>Rıza</b></td><td>Recep Sağlık</td><td>Kuru, tek kelimelik ironi</td></tr>
+            <tr><td><b>Nöbetçi</b></td><td>Nick</td><td>Aşırı kibar İngiliz; şaka nezaketin kendisi</td></tr>
+          </tbody>
+        </table>
+        <p style="color:var(--mute);font-size:15px;margin-top:14px">Sesler ElevenLabs ile; müzik ve efektler kodla sentezlendi. Animasyon saniyede 12 çizimle (“on twos”) kodla çizildi.</p>
+        <div class="score"><span>TARİH 1</span><span>UFUK 0</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dunya">
+  <div class="wrap">
+    <span class="num">03 · Görsel dünya</span>
+    <h2>Kadro, afiş ve “Gerçekte ne oldu?”</h2>
+    <p class="lede">Her bölümün sonunda kısa bir el çizimi kart, olayın gerçek tarihini anlatır. Dizinin öğreten yanı burada.</p>
+    <div class="gal">
+      <figure class="g-key"><img src="media/keyart.jpg" alt="Siyah figür vazo üslubunda Bölüm 1 afişi: Ufuk Truva surlarının önünde" loading="lazy"><figcaption><b>Bölüm 1 afişi.</b> Attika siyah figür vazo üslubu.</figcaption></figure>
+      <figure class="g-real"><video controls playsinline preload="none" poster="media/gercekte.jpg" src="media/gercekte_ne_oldu.mp4"></video><figcaption><b>“Gerçekte ne oldu?”</b> Bölüm sonu el çizimi bilgi kartı.</figcaption></figure>
+      <figure class="g-cast"><img src="media/cast.jpg" alt="Kadro: Ufuk, Rıza ve çay bardağı" loading="lazy"><figcaption><b>Kadro.</b> Ufuk, Rıza ve dizinin marka nesnesi: ince belli bardak.</figcaption></figure>
+      <figure class="g-faces"><img src="media/faces.jpg" alt="Ufuk'un yüz ifadeleri" loading="lazy"><figcaption><b>İfade tablosu.</b> Kendinden emin, şüpheli, yenik.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="tarzlar" class="styles">
+  <div class="wrap">
+    <span class="num" style="color:var(--must)">04 · Tarz denemeleri</span>
+    <h2>Aynı adam, on farklı dünya</h2>
+    <p class="lede">Her dönem kendi görsel diliyle anlatılabilir. Ufuk'u ve bir tarihsel arka planı on birbirine benzemeyen tarzda çizdik: her biri 5 saniye, sessiz, tamamen kodla çizilmiş. Görüntü üretim modeli kullanılmadı. Klipler göründükçe oynar, tıklayınca durur.</p>
+    <div class="sgrid" id="sgrid"></div>
+    <div class="pick">
+      <div><b>En hızlı üretilenler</b><p>Piksel, Karagöz, minyatür ve art-deco. Tam bölüme en kolay ölçeklenenler.</p></div>
+      <div><b>Bizim favorimiz</b><p>Karagöz: hem yerel hem global izleyiciye özgün. Gölge oyunu formu diziye kimlik verir.</p></div>
+      <div><b>En “premium”</b><p>Kil stop-motion. En sıcak görünen ama karesi en yavaş üretilen tarz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="nasil">
+  <div class="wrap">
+    <span class="num">05 · Nasıl yapıldı</span>
+    <h2>Kamera yok, çizim modeli yok, sadece kod</h2>
+    <p class="lede">Her kare koddan çizildi. Bu sayede her şey tekrar üretilebilir, düzenlenebilir ve bölümden bölüme tutarlı kalır.</p>
+    <div class="tools">
+      <div class="card"><h3>Animasyon motorları</h3><p>Pilot ve dört tarz kod tabanlı bir çizim motoruyla, Karagöz ve minyatür ayrı bir sanat-hareket motoruyla yapıldı.</p></div>
+      <div class="card"><h3>Resim kütüphaneleri</h3><p>Mısır duvarı ve kil sahnesi, katman katman boyayan bir resim kütüphanesiyle çizildi.</p></div>
+      <div class="card"><h3>Manim ve HyperFrames</h3><p>Matematik anlatım tarzı Manim ile, art-deco afiş HTML ve SVG animasyonuyla.</p></div>
+      <div class="card"><h3>Ses</h3><p>Karakter sesleri ElevenLabs; müzik ve efektler kodla sentezlendi, konuşmaya göre kısıldı.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sonra" class="ep">
+  <div class="wrap">
+    <span class="num">06 · Sırada ne var</span>
+    <h2>Pilottan sezona</h2>
+    <ol class="next">
+      <li><b>Ana tarzı seçmek.</b> Tek bir tarzla mı gidilecek, yoksa her dönem kendi tarzında mı anlatılacak?</li>
+      <li><b>Tam bölüm uzunluğu.</b> 56 saniyelik pilottan 7 dakikalık formata: üç deneme, aydınlanma, dönüş.</li>
+      <li><b>Kafe kadrosu.</b> Selin (tarih öğretmeni) ve Kerem (dizi/oyun meraklısı) ile kafe sahnelerini genişletmek.</li>
+      <li><b>Bölüm listesi.</b> Titanik, Moğol donanması, Ay'a iniş, Kolomb, İstanbul'un fethi: denemelerdeki her dünya bir bölüm adayı.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="quote">“…Okay. Two weeks.”</div>
+    <div>Sıradan Adam · Ordinary Man · pilot sunumu</div>
+  </div>
+</footer>
+
+<script>
+const S = [
+  ["01_rubberhose_titanik", "1930'lar çizgi filmi", "Titanik · 1912", "Lastik hortum kollar, beyaz eldivenler, film greni. Buzdağının gözleri açılıyor, Ufuk çay kaldırıyor.", "çizim motoru"],
+  ["02_ukiyoe_1281", "Japon ahşap baskı", "Moğol donanması · 1281", "Oyulmuş dalga, kalıp kalıp basılmış renkler, washi kağıdı. Ufuk tekne burnunda fırtınaya el sallıyor.", "çizim motoru"],
+  ["03_pixel_ay1969", "Piksel sanat", "Ay'a iniş · 1969", "320×180 ızgara, 16 renk. Ufuk ceketini uzay giysisinin üstüne giymiş, alçak yerçekiminde zıplıyor.", "çizim motoru"],
+  ["04_halftone_1903", "Gazete baskısı", "İlk uçuş · 1903", "Nokta tramlı gazete fotoğrafı. Manşet: Üst kanatta kimliği belirsiz bir yolcu.", "çizim motoru"],
+  ["05_karagoz_1453", "Karagöz perdesi", "Gemiler karadan · 1453", "Işık geçiren boyalı deri parçalar, perçinli eklemler. Gemi tepeden geçerken Ufuk çay kaldırıyor.", "sanat-hareket motoru"],
+  ["06_minyatur_1271", "Fars minyatürü", "İpek Yolu · 1271", "Perspektifsiz, desenlerle dolu, altın gökyüzü. Ufuk son deveye ters binmiş, rotayı anlatıyor.", "sanat-hareket motoru"],
+  ["07_misir_duvar_2560mo", "Mısır mezar duvarı", "Piramit · MÖ 2560", "Duvar aşama aşama boyanıyor. İşçiler blok sürüklerken Ufuk bir tekerlek getiriyor.", "resim kütüphanesi"],
+  ["08_kil_1812", "Kil stop-motion", "Rusya kışı · 1812", "Hamurdan set, saniyede 12 kare. Ufuk iki köşeli şapkalı kardan adama çay kaldırıyor.", "resim kütüphanesi"],
+  ["09_manim_newton1666", "Geometrik anlatım", "Newton · 1666", "Ufuk elmanın yukarı düşeceğini çiziyor. Elma yerçekimini dinleyip kafasına iniyor.", "Manim"],
+  ["10_artdeco_kolomb1492", "Art-deco afiş", "Kolomb · 1492", "1930'ların vapur afişi. Ufuk dürbünü ters yöne tutuyor: “Ben olsam doğuya giderdim…”", "HyperFrames"],
+];
+const g = document.getElementById("sgrid");
+S.forEach(([f, t, w, d, tool], i) => {
+  const el = document.createElement("article");
+  el.className = "st";
+  el.innerHTML = `<video muted loop playsinline preload="none" poster="media/stil/${f}.jpg" src="media/stil/${f}.mp4" aria-label="${t}: ${w}"></video>
+    <div class="in"><div class="k"><span>${String(i + 1).padStart(2, "0")} · ${w}</span><span class="tool">${tool}</span></div><h3>${t}</h3><p>${d}</p></div>`;
+  g.appendChild(el);
+});
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const vids = [...document.querySelectorAll(".st video")];
+vids.forEach(v => v.addEventListener("click", () => { v.dataset.user = "1"; v.paused ? v.play() : v.pause(); }));
+if (!reduce && "IntersectionObserver" in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting) { if (!v.dataset.user) v.play().catch(() => {}); } else v.pause();
+  }), { threshold: 0.5 });
+  vids.forEach(v => io.observe(v));
+}
+</script>
+</body>
+</html>
