@@ -11,7 +11,7 @@
 
 Her bölümde sıradan bir adam kafede "ben olsam şöyle yapardım" der, o anda o olayın içine ışınlanır, kendi planını dener, her seferinde farklı ve gittikçe büyüyen bir felaketle yenilir. Sonunda gerçek kararın neden öyle alındığını anlar.
 
-**Esprinin kaynağı:** Kibir ve yenilgi.
+**Esprinin kaynağı:** İddia ve yenilgi.
 **Akılda kalan tarafı:** Her yenilgi, asıl kararın arkasındaki *gerçek sebebi* gösterir. İzleyici gülerken bir şey de öğrenir.
 
 ---
