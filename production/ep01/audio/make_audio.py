@@ -10,7 +10,7 @@ at the times the animation uses (see VO below), with the music ducked under them
 import json, os, subprocess, wave
 import numpy as np
 
-SR, DUR = 48000, 56.0
+SR, DUR = 48000, 83.2
 N = int(SR * DUR)
 HERE = os.path.dirname(os.path.abspath(__file__))
 rng = np.random.default_rng(7)
@@ -232,19 +232,75 @@ place(sfx, crash, 44.0)
 # --- H: birds (KO), a sip, "two weeks", and a sad trombone ---
 for i in range(5):
     n = int(.12 * SR); tt = np.arange(n) / SR
-    place(sfx, np.sin(2 * np.pi * (3200 + 900 * np.sin(tt * 90)) * tt) * env(n, .01, .05) * .08, 45.9 + i * .23)
-place(sfx, lp(noise(.5), 2500) * (np.sin(np.linspace(0, 30, int(.5 * SR))) ** 2) * .2, 48.0)   # slurp
+    place(sfx, np.sin(2 * np.pi * (3200 + 900 * np.sin(tt * 90)) * tt) * env(n, .01, .05) * .08, 65.1 + i * .23)
+place(sfx, lp(noise(.5), 2500) * (np.sin(np.linspace(0, 30, int(.5 * SR))) ** 2) * .2, 67.2)   # slurp
 for i, (m, d) in enumerate([(55, .22), (54, .22), (53, .22), (52, .55)]):   # sad trombone, right after "weeks"
     n = int(d * SR)
-    place(music, lp(tone(midi(m), d, 'saw', .02 if i < 3 else .06), 1200) * env(n, .03, .1) * .14, 51.45 + i * .22)
+    place(music, lp(tone(midi(m), d, 'saw', .02 if i < 3 else .06), 1200) * env(n, .03, .1) * .14, 70.65 + i * .22)
+
+
+# --- M (v2): the montage. A fast frame-drum and the theme on pizzicato, double time; a sting on every failure ---
+groove(music, 45.8, 61.8, 'frame', .26)
+bass(music, 45.8, 61.8, 50, .12)
+for k in range(4):
+    play_theme(music, 45.9 + k * 4.0, 'pizz', .22, transpose=12 if k % 2 else 0, tempo=2.2)
+def thud(t, g=.8):
+    n = int(.5 * SR); tt = np.arange(n) / SR
+    place(sfx, (np.sin(2 * np.pi * 60 * tt) * np.exp(-tt * 9) + lp(noise(.5), 600) * np.exp(-tt * 12) * .5) * g, t)
+def whoosh(t, d=.4, g=.25):
+    place(sfx, lp(noise(d), 5000) * np.linspace(0, 1, int(d * SR)) ** 2 * g, t)
+def slide(t, f0, f1, d, g=.2):
+    place(sfx, np.sin(2 * np.pi * np.cumsum(np.linspace(f0, f1, int(d * SR))) / SR) * env(int(d * SR), .01, .1) * g, t)
+def fail_sting(t):   # two descending plucks: "nope"
+    place(music, pluck(midi(62), .3, .7, .99) * .35, t); place(music, pluck(midi(61), .5, .7, .99) * .35, t + .16)
+# 2 catapult
+for i in range(4): place(sfx, M(drum('ka') * .5, pluck(midi(48 + i), .12, .3, .98) * .2), 46.2 + i * .15)   # winding creak
+place(sfx, M(drum('dum') * .8, hp(noise(.2), 1500) * np.exp(-np.arange(int(.2 * SR)) / SR * 20) * .4), 46.88)   # release THWACK
+slide(47.05, 500, 1800, .35); thud(47.4, 1.0); fail_sting(47.45); slide(47.55, 900, 300, .45, .12)
+# 3 tunnel
+for i in range(12): place(sfx, hp(noise(.07), 2000) * np.exp(-np.arange(int(.07 * SR)) / SR * 40) * .3, 48.25 + i * .066)   # spoon scrapes
+slide(49.0, 1200, 200, .3, .18); place(sfx, M(drum('dum'), drum('tek') * .4), 49.6); fail_sting(49.95)
+# 4 ram
+for i in range(6): place(sfx, drum('ka') * .6, 50.5 + i * .14)
+n = int(1.0 * SR); tt = np.arange(n) / SR
+place(sfx, (np.sin(2 * np.pi * 110 * tt) + .5 * np.sin(2 * np.pi * 167 * tt)) * np.exp(-tt * 5) * .7, 51.3)   # BONK
+thud(51.3, .7); fail_sting(51.45)
+for i in range(4):
+    n = int(.12 * SR); tt = np.arange(n) / SR
+    place(sfx, np.sin(2 * np.pi * (3200 + 900 * np.sin(tt * 90)) * tt) * env(n, .01, .05) * .06, 51.55 + i * .2)
+# 5 knock
+for k in (52.5, 52.68, 52.86): place(sfx, drum('dum') * .5, k)
+place(sfx, lp(noise(.15), 3000) * .25, 53.15); thud(53.85, .9); fail_sting(53.95)
+# 6 pole vault
+for i in range(5): place(sfx, drum('ka') * .6, 54.75 + i * .13)
+place(sfx, pluck(midi(45), .4, .3, .99) * .4, 55.4); slide(55.45, 400, 1400, .45); slide(56.0, 1400, 300, .25, .2); thud(56.25, .9); fail_sting(56.35)
+# 7 disguise: a jaunty whistle on the way in, then the hatch, Kadıköy, and arrows
+for i, m in enumerate([74, 76, 78, 79, 78, 76]):
+    place(music, tone(midi(m + 12), .11, 'sine', .01) * env(int(.11 * SR), .01, .04) * .08, 56.85 + i * .12)
+place(sfx, lp(noise(.15), 3000) * .25, 57.55); thud(61.4, .8)
+for ta in (61.5, 61.6, 61.7):
+    place(sfx, M(drum('tek') * .6, np.sin(2 * np.pi * 180 * np.arange(int(.2 * SR)) / SR) * np.exp(-np.arange(int(.2 * SR)) / SR * 25) * .5), ta)
+whoosh(61.62, .3); fail_sting(61.75)
+# 8 bare hands
+for i in range(8): place(sfx, hp(noise(.05), 3000) * .2, 64.05 + i * .06)
+slide(64.15, 900, 500, .4, .12); slide(64.55, 700, 250, .4, .15); thud(64.95, 1.0)
+
+# --- H2 (v2): the horse. Wheels rumble, the gate creaks open, the theme returns slowly on the lyre: the real plan ---
+n = int(3.3 * SR); tt = np.arange(n) / SR
+place(sfx, lp(noise(3.3), 250) * (0.6 + .4 * np.sin(2 * np.pi * 6 * tt)) * env(n, .5, .5) * .5, 71.2)
+for i in range(10): place(sfx, pluck(midi(40 + (i % 3)), .3, .2, .98) * .15, 71.3 + i * .33)   # wooden creaks
+n = int(.9 * SR); place(sfx, lp(tone(np.linspace(90, 140, n), .9, 'saw'), 700) * env(n, .1, .2) * .15, 73.2)   # gate creak
+thud(75.5, .8)
+play_theme(music, 71.4, 'lyre', .3, tempo=.9)
+place(sfx, lp(noise(.5), 2500) * (np.sin(np.linspace(0, 30, int(.5 * SR))) ** 2) * .18, 77.95)   # slurp
 
 # --- I: the end card: the theme comes home, on both instruments, with pops for the titles ---
-for t_ in (52.3, 52.8, 53.5, 53.7):
+for t_ in (79.5, 80.0, 80.7, 80.9):
     place(sfx, np.sin(2 * np.pi * np.linspace(600, 1200, int(.08 * SR)) * np.arange(int(.08 * SR)) / SR) * env(int(.08 * SR), .002, .05) * .15, t_)
-play_theme(music, 52.45, 'saz', .3, tempo=1.35)
-play_theme(music, 52.45, 'lyre', .18, transpose=-12, tempo=1.35)
-groove(music, 52.45, 55.8, 'darbuka', .2)
-place(sfx, sw[: int(1.2 * SR)] * .15, 54.3)
+play_theme(music, 79.65, 'saz', .3, tempo=1.35)
+play_theme(music, 79.65, 'lyre', .18, transpose=-12, tempo=1.35)
+groove(music, 79.65, 83.0, 'darbuka', .2)
+place(sfx, sw[: int(1.2 * SR)] * .15, 81.5)
 
 # --- ambience beds so no second is ever dead silent ---
 def bed(t0, t1, fc, g):
@@ -252,8 +308,8 @@ def bed(t0, t1, fc, g):
     b = lp(noise(t1 - t0), fc) * (0.7 + .3 * np.sin(np.linspace(0, 2 * np.pi * (t1 - t0) / 4, n)))
     place(sfx, b * env(n, .4, .4) * g, t0)
 bed(6.2, 17.0, 900, .05)      # café room tone
-bed(20.6, 51.8, 500, .06)     # Troy: sea wind
-bed(51.8, 56.0, 900, .03)
+bed(20.6, 79.0, 500, .06)     # Troy: sea wind
+bed(79.0, 83.2, 900, .03)
 for i in range(4):            # gulls over the beach
     n = int(.4 * SR); tt = np.arange(n) / SR
     place(sfx, np.sin(2 * np.pi * (1500 - 500 * tt / .4 + 200 * np.sin(tt * 40)) * tt) * env(n, .05, .2) * .05, 22.0 + i * 1.7)
@@ -273,9 +329,13 @@ def write(path, x):
 
 
 # --- VO, if the files are present: placed where the animation lip-syncs them; music ducks under speech ---
-VO = {'n1': 1.0, 'u1': 6.9, 'r1': 13.0, 'u2': 14.4, 'u3': 26.3, 'g1': 36.5, 'u4': 40.1, 'u5': 49.0, 'r2': 54.3}
+VO = {'n1': 1.0, 'u1': 6.9, 'r1': 13.0, 'u2': 14.4, 'u3': 26.3, 'g1': 36.5, 'u4': 40.1,
+      'm2': 45.9, 'm3': 48.05, 'm4': 50.25, 'm5': 52.6, 'm6': 54.65, 'g1b': 57.7, 'u4b': 60.1, 'm8': 61.95,
+      'u5': 68.2, 'h1': 75.6, 'r2': 81.5}
 FILES = {'n1': 'n1_narrator.mp3', 'u1': 'u1_tenyears.mp3', 'r1': 'r1_emin.mp3', 'u2': 'u2_absolutely.mp3', 'u3': 'u3_ladders.mp3',
-         'g1': 'g1_where.mp3', 'u4': 'u4_kadikoy.mp3', 'u5': 'u5_twoweeks.mp3', 'r2': 'r1_emin.mp3'}
+         'g1': 'g1_where.mp3', 'u4': 'u4_kadikoy.mp3', 'u5': 'u5_twoweeks.mp3', 'r2': 'r1_emin.mp3',
+         'm2': 'm2_catapult.mp3', 'm3': 'm3_tunnel.mp3', 'm4': 'm4_ram.mp3', 'm5': 'm5_delivery.mp3', 'm6': 'm6_polevault.mp3',
+         'g1b': 'g1_where.mp3', 'u4b': 'u4_kadikoy.mp3', 'm8': 'm8_climb.mp3', 'h1': 'h1_horse.mp3'}
 vo = buf()
 duck = np.ones(N)
 vodir = os.path.join(HERE, '..', 'assets', 'vo')

@@ -42,11 +42,13 @@ Her bölümde sıradan bir adam kafede "ben olsam şöyle yapardım" der, o anda
 |---|---|---|---|
 | 1 | **Kafe soğuk açılış** | 0:00–0:45 | Arkadaşlar bir konuyu tartışıyor. Ufuk araya girer: *"Ben olsam…"* |
 | 2 | **Işınlanma** | 0:45–1:00 | Rıza Abi: *"Emin misin?"* Bardaktaki çay girdap olur, Ufuk olay yerine düşer. Elinde hâlâ çay bardağı vardır |
-| 3 | **1. deneme** | 1:00–2:30 | En bariz plan. Ufuk kendinden emin. Felaket |
-| 4 | **2. deneme** | 2:30–4:00 | "Tamam, şunu düzelteyim." Başka bir sebepten felaket |
-| 5 | **3. deneme** | 4:00–5:30 | Ufuk çaresiz, en uç versiyonu dener. En büyük felaket |
-| 6 | **Aydınlanma** | 5:30–6:15 | Olayın gerçek kahramanı orijinal planı uygular, işe yarar. Ufuk: *"…Haa. O yüzden öyle yapmışlar."* |
+| 3 | **İlk büyük plan** | 1:00–2:00 | En bariz plan. Ufuk kendinden emin. Felaket |
+| 4 | **Hızlı deneme montajı** | 2:00–5:00 | Ufuk tek denemeyle vazgeçmez: **5–10 farklı plan, hızlı hızlı**. Her biri “yapacak… olmayacak” ritminde: bir saniye kendinden emin kurulum, bir saniye felaket. Ekranda deneme sayacı (#2, #3, #4…). Her başarısızlık gerçek bir sebebe dayanır |
+| 5 | **Pes etme** | 5:00–5:30 | Yerde, üstü başı perişan, çayı hâlâ elinde: “…Tamam. İki hafta.” |
+| 6 | **Aydınlanma** | 5:30–6:15 | Ufuk'un gözü önünde olayın gerçek kahramanı orijinal planı uygular, işe yarar. Ufuk: *"…Haa. O yüzden öyle yapmışlar."* |
 | 7 | **Dönüş** | 6:15–7:00 | Kafeye geri döner. Saçı yanık, üstü çamurlu vs. Tam alçakgönüllü bir şey söyleyecekken başka bir konuya *"Ama ben olsam…"* der. Rıza Abi bardağı doldurur. Kararma |
+
+**Ritim kuralı:** Ufuk asla tek denemede pes etmez. Montajda en az 5, en çok 10 deneme olur; tempo hızlanır, kurulumlar kısalır, felaketler büyür. Pes etmek en sonda ve tek seferdir.
 
 **Altın kural:** Her denemenin başarısızlığı, gerçek tarihte veya hikâyede o planın seçilmemesinin *gerçek bir sebebine* dayanmalı. Saçma kaza değil, mantıklı ceza.
 

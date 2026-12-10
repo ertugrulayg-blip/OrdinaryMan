@@ -1,9 +1,22 @@
 # SIRADAN ADAM / ORDINARY MAN — Bölüm 1: TRUVA
-## Yönetmen ve sanat yönetmeni notları (demo, 56 sn)
+## Yönetmen ve sanat yönetmeni notları (demo v2, 83 sn)
 
 ### Tek cümlelik pitch
 Kadıköy'de bir kahvede TV belgeseline “On yıl mı? Ben o şehri bir haftada alırdım” diyen Ufuk, çayının girdabından
 Truva'ya düşer; merdivenli parlak planı on beş saniyede çöker. Tarih 1, Ufuk 0.
+
+### v2 güncellemesi: tek deneme yok, hızlı montaj var
+İlk kurguda Ufuk merdivenden düşüp hemen pes ediyordu. Yeni kural: **Ufuk asla tek denemede vazgeçmez.**
+Merdivenden sonra yedi plan daha, hızlı hızlı; her biri “yapacak… olmayacak” ritminde (bir saniye kurulum,
+bir saniye felaket) ve sol üstte deneme sayacı (#2…#8):
+1. Merdiven (asıl sahne) · 2. Mancınık: surun yüzüne yapışır · 3. Çay kaşığıyla tünel: yanlış taraftan çıkar ·
+4. Tek kişilik koçbaşı: BONK · 5. Kapıyı çalar, “Hello? Delivery!”: kapak suratına kapanır ·
+6. Mızrakla sırıkla atlama: surun dörtte biri · 7. Miğfer ve güneş gözlüğüyle kılık: nöbetçi yine sorar,
+cevap yine “…Kadıköy.” (geri dönüş esprisi), oklar · 8. “Fine. I'll just climb.”: çıplak elle, hemen kayar.
+Sonra pes: “…Okay. Two weeks.” Ve yeni **aydınlanma** sahnesi: yerde oturan Ufuk'un gözü önünde Akhalar tahta atı
+kapıya sürer, kapı açılır, at içeri girer. Ufuk: “Ohh… a horse.” Tarih 1, Ufuk 0.
+Her başarısızlığın gerçek bir sebebi var: surlar yüksek ve kalın, temeller kaya, kapı bronz kaplı, nöbetçi uyanık.
+Truva'yı on yıl sonra düşüren güç değil, hileydi.
 
 ### Aldığım kararlar ve nedenleri
 
