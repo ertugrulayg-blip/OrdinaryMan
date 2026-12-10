@@ -107,6 +107,25 @@ figcaption b{color:var(--ink)}
 .opt span,.opt em{position:relative}.opt em{font-style:normal;opacity:0}
 .voted .opt em{opacity:1}.voted .opt{cursor:default}.opt.me{border-color:var(--tea)}
 .pf{font-size:13.5px;color:var(--mute);margin-top:10px}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:26px;margin-top:40px}
+.ph-card figcaption{color:#c8c0ad;font-size:15px;margin-top:14px}.ph-card figcaption b{color:#fff}
+.phone{position:relative;aspect-ratio:9/16;max-width:320px;margin:0 auto;border-radius:30px;overflow:hidden;background:#000;border:8px solid #0a0f1e;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 30px 50px -30px #000}
+.phone img{width:100%;height:100%;object-fit:cover;border:0;border-radius:0}
+.phone .cap{position:absolute;left:10px;right:10px;bottom:22%;text-align:center;font:800 15px/1.25 Inter,sans-serif;color:#fff;text-shadow:0 2px 4px #000,0 0 2px #000}
+.phone .cap.big{font-size:19px}
+.duet{display:grid;grid-template-rows:1fr 1fr}.duet .half{position:relative;overflow:hidden}.duet .half .cap{bottom:10px}.duet .half img{object-position:50% 85%}
+.you{background:linear-gradient(#2a3a62,#121a30)}.sil{position:absolute;left:50%;bottom:0;width:46%;aspect-ratio:1/1.3;transform:translateX(-50%);background:radial-gradient(circle at 50% 22%,#56658c 0 20%,transparent 21%),radial-gradient(ellipse at 50% 100%,#56658c 0 48%,transparent 49%)}
+.tag,.sound,.board{position:absolute;left:12px;font:700 12px Inter,sans-serif;color:#fff;background:rgba(0,0,0,.55);padding:5px 9px;border-radius:20px}
+.tag{top:12px}.sound{bottom:12px}
+.board{top:12px;left:50%;transform:translateX(-50%);font:400 17px Anton,sans-serif;letter-spacing:.08em;background:var(--tea);border-radius:6px;white-space:nowrap}
+.cmts{position:absolute;left:0;right:0;bottom:0;padding:40px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85) 30%)}
+.cmts p{margin:6px 0;font-size:12.5px;line-height:1.3;color:#eee}.cmts b{color:#fff}.cmts .re{padding-left:14px;color:var(--must)}
+.aud{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:50px}
+.aud>div{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px 22px}
+.aud>div>b{display:block;color:var(--must);font:400 21px/1.2 Anton,sans-serif;letter-spacing:.05em;margin-bottom:8px}
+.aud ul{margin:0;padding-left:1.1em;color:#d9d1c0;font-size:15.5px}.aud li{margin:7px 0}.aud li b{color:#fff}
+.lines{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.lines span{font:italic 700 18px Playfair,Georgia,serif;color:var(--navy);background:var(--must);padding:8px 16px;border-radius:30px}
 /* ---- how + next */
 .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:32px}
 .next{padding-left:1.2em;margin:24px 0 0}
@@ -123,7 +142,7 @@ footer .quote{color:var(--must);font-size:clamp(22px,2.6vw,30px);margin-bottom:1
 <header class="hero">
   <div class="wrap">
     <div class="top"><span>Animasyon dizisi · pilot sunumu</span>
-      <nav><a href="#fikir">Fikir</a><a href="#bolum">Bölüm 1</a><a href="#dunya">Görsel dünya</a><a href="#tarzlar">10 tarz</a><a href="#topluluk">Topluluk</a><a href="#sonra">Sırada</a></nav></div>
+      <nav><a href="#fikir">Fikir</a><a href="#bolum">Bölüm 1</a><a href="#dunya">Görsel dünya</a><a href="#tarzlar">10 tarz</a><a href="#topluluk">Topluluk</a><a href="#meme">Meme</a><a href="#sonra">Sırada</a></nav></div>
     <div class="title">
       <h1>Sıradan Adam<span>Ordinary Man</span></h1>
       <div class="quote">“Ben olsam şöyle yapardım…”</div>
@@ -248,9 +267,58 @@ footer .quote{color:var(--must);font-size:clamp(22px,2.6vw,30px);margin-bottom:1
   </div>
 </section>
 
+<section id="meme" class="styles">
+  <div class="wrap">
+    <span class="num" style="color:var(--must)">06 · Meme planı</span>
+    <h2>İnternet kendi Ufuk'larını bulacak</h2>
+    <p class="lede">Hedefimiz “Sıradan Adam”ı bir lakaba çevirmek. İnternette maçtan siyasete, yemek tarifinden tarihe kadar “ben olsam…” diye başlayan her yorumun altına biri “sıradan adam 🍵” yazacak. Viral repliklerin hepsi böyle yayılır: kısa, tekrar edilebilir ve herkesin tanıdığı birine yapıştırılabilir. Dizi böylece kendi reklamını kendi yapar.</p>
+    <div class="phones">
+      <figure class="ph-card">
+        <div class="phone duet"><div class="half"><img src="media/meme_on_yil.jpg" alt="Ufuk kahvede: On yıl mı? Ben o şehri bir haftada alırdım."><span class="cap">“On yıl mı? Ben bir haftada alırdım.”</span></div><div class="half you"><div class="sil"></div><span class="cap">Senin planın?</span></div><div class="tag">DÜET · #BenOlsam</div></div>
+        <figcaption><b>Düet: “Sen olsan ne yapardın?”</b> Ufuk'un iddiasının yanına herkes kendi planını çeker. En iyi planlar sonraki bölümde Ufuk'un ağzından denenir ve elbette çöker.</figcaption>
+      </figure>
+      <figure class="ph-card">
+        <div class="phone"><img src="media/meme_kadikoy.jpg" alt="Ufuk merdivende ter içinde: ...Kadıköy."><span class="cap big">“Nerelisin?”<br>“…Kadıköy.”</span><div class="sound">♪ …Kadıköy. · Sıradan Adam</div></div>
+        <figcaption><b>Ses trendi.</b> Replikler TikTok ve Reels ses kütüphanesine konur. Herkes kendi memleketini söyler: “…Trabzon.”, “…Kreuzberg.” Her şehir kendi Ufuk'unu çeker.</figcaption>
+      </figure>
+      <figure class="ph-card">
+        <div class="phone"><img src="media/meme_iki_hafta.jpg" alt="Ufuk yerde yatıyor, çay bardağı havada: Tamam. İki hafta."><div class="board">TARİH 1 · UFUK 0</div>
+          <div class="cmts"><p><b>@derbi_uzmani</b> ben olsam 3-0 alırdık</p><p class="re"><b>@ece.k</b> sıradan adam detected 🍵</p><p><b>@mehmet_1453</b> ben olsam surları üç günde…</p><p class="re"><b>@siradanadam</b> Emin misin?</p></div></div>
+        <figcaption><b>Yorum dili.</b> “Sıradan adam detected”, “Emin misin?” ve “Tarih 1 – Ufuk 0” her başarısız iddianın altına yazılan hazır cevaplara dönüşür.</figcaption>
+      </figure>
+    </div>
+
+    <div class="aud">
+      <div><b>Z kuşağı için</b>
+        <ul>
+          <li>15–60 saniyelik dikey kesitler: her bölüm 3–4 ayrı kısa video çıkarır.</li>
+          <li>Düet ve stitch için hazır, boşluk bırakılmış sahneler.</li>
+          <li>Sticker ve GIF paketi: WhatsApp, Telegram, Giphy. Çay kaldıran Ufuk her sohbette.</li>
+          <li>“Ufuk filtresi”: bıyık, tepedeki perçem ve elde çay bardağı.</li>
+          <li>Ton: ironik, kendini tiye alan, ders vermeyen. Öğreten taraf hep şakanın içinde.</li>
+        </ul></div>
+      <div><b>Tarih ve vatan sevdalıları için</b>
+        <ul>
+          <li>Ufuk tarihle dalga geçmez, kendi ukalalığıyla dalga geçer. Kahraman her zaman tarihin kendisidir.</li>
+          <li>Fetih 1453, Malazgirt 1071, Kurtuluş Savaşı gibi bölümlerde Ufuk'un planı çöker, ecdadın planının neden dahice olduğu ortaya çıkar.</li>
+          <li>Sonuç: gurur, kahkaha ve öğrenme bir arada. “Tarih 1 – Ufuk 0” bu kitle için bir zafer cümlesidir.</li>
+          <li>Kutsal sayılan anlar (Çanakkale gibi) saygılı tonda, Ufuk'un sustuğu ve öğrendiği bölümler olarak işlenir.</li>
+        </ul></div>
+      <div><b>İki kitleyi buluşturan şey</b>
+        <ul>
+          <li>Z kuşağı Ufuk'a güler, tarih seven kitle tarihin haklı çıkmasına sevinir. İkisi de aynı videoyu paylaşır.</li>
+          <li>Global izleyici için aynı formül her ülkenin tarihinde işler: Titanik, Ay'a iniş, Kolomb.</li>
+          <li>Etiketler: <b>#SıradanAdam #BenOlsam #OrdinaryMan</b></li>
+        </ul></div>
+    </div>
+
+    <div class="lines"><span>“Ben olsam…”</span><span>“Emin misin?”</span><span>“…Kadıköy.”</span><span>“Tamam. İki hafta.”</span><span>Tarih 1 – Ufuk 0</span></div>
+  </div>
+</section>
+
 <section id="nasil">
   <div class="wrap">
-    <span class="num">06 · Nasıl yapıldı</span>
+    <span class="num">07 · Nasıl yapıldı</span>
     <h2>Kamera yok, çizim modeli yok, sadece kod</h2>
     <p class="lede">Her kare koddan çizildi. Bu sayede her şey tekrar üretilebilir, düzenlenebilir ve bölümden bölüme tutarlı kalır.</p>
     <div class="tools">
@@ -264,7 +332,7 @@ footer .quote{color:var(--must);font-size:clamp(22px,2.6vw,30px);margin-bottom:1
 
 <section id="sonra" class="ep">
   <div class="wrap">
-    <span class="num">07 · Sırada ne var</span>
+    <span class="num">08 · Sırada ne var</span>
     <h2>Pilottan sezona</h2>
     <ol class="next">
       <li><b>Ana tarzı seçmek.</b> Tek bir tarzla mı gidilecek, yoksa her dönem kendi tarzında mı anlatılacak?</li>
