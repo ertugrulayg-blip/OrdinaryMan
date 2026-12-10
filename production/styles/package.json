@@ -1,0 +1,14 @@
+{
+  "name": "ufukrubber",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "scripts": {
+    "still": "node '/home/user/OrdinaryMan/.agents/skills/anidoodle/engine/tools/still.mjs' ufukRubber",
+    "render": "node '/home/user/OrdinaryMan/.agents/skills/anidoodle/engine/tools/render.mjs' ufukRubber",
+    "framecheck": "node '/home/user/OrdinaryMan/.agents/skills/anidoodle/engine/tools/framecheck.mjs' ufukRubber",
+    "ship": "node '/home/user/OrdinaryMan/.agents/skills/anidoodle/engine/tools/ship.mjs' ufukRubber"
+  }
+}

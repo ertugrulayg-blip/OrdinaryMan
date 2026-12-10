@@ -90,7 +90,8 @@ port = srv.server_address[1]
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 
 with sync_playwright() as p:
-    b = p.chromium.launch(args=['--disable-web-security', '--enable-gpu-rasterization', '--ignore-gpu-blocklist'])
+    import os
+    b = p.chromium.launch(**({'executable_path': os.environ['HUASHU_BROWSER']} if os.environ.get('HUASHU_BROWSER') else {}), args=['--disable-web-security', '--enable-gpu-rasterization', '--ignore-gpu-blocklist'])
     pg = b.new_page(viewport={'width': 1920, 'height': 1080}, device_scale_factor=1)
     errors = []
     def on_console(m):
